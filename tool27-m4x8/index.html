@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<!-- aio-track:start (올인원 자료 페이지 추적 v1 2026-12-08: GA4 G-D3Z0P8VQ6G + 메타 픽셀 + 홈페이지·라이브클래스·예약 링크 꼬리표) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D3Z0P8VQ6G"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+(function(){
+var PIXEL=true;
+var h=location.hostname,seg=location.pathname.split('/').filter(Boolean);
+var SITE=/allinoneedu\.net$/.test(h)?h.split('.')[0]:(/github\.io$/.test(h)&&seg.length?seg[0]:h.split('.')[0]);
+SITE=(SITE||'site').toLowerCase().replace(/[^a-z0-9]+/g,'_');
+var TEACH=/^(areum|decision|goeun|hyuncheol|jasmine|kyunghee|pentakill|saerom|seokhoon|sujung|yongsik|yunju)$/.test(SITE);
+var pp=seg.slice(/github\.io$/.test(h)?1:0).join('_').replace(/\.html?$/,'');
+var PAGE=(pp||'home').toLowerCase().replace(/[^a-z0-9]+/g,'_').slice(0,40);
+var q=new URLSearchParams(location.search),IN='direct';
+try{if(q.get('utm_source')){sessionStorage.setItem('aio_in',q.get('utm_source'));}IN=sessionStorage.getItem('aio_in')||'';}catch(e){IN=q.get('utm_source')||'';}
+if(!IN){try{var rh=document.referrer?new URL(document.referrer).hostname:'';IN=!rh?'direct':(/allinoneedu\.net$/.test(rh)?'internal':'ref_'+rh.replace(/^www\./,'').split('.')[0]);}catch(e){IN='direct';}}
+IN=IN.toLowerCase().replace(/[^a-z0-9]+/g,'_').slice(0,30);
+gtag('js',new Date());gtag('config','G-D3Z0P8VQ6G',{site:SITE,page_key:PAGE});
+if(PIXEL){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2283027713094000');fbq('track','PageView');}
+function camp(u){var x=u.hostname+u.pathname;
+if(/jungsi/.test(x))return 'jungsi3_2027';if(/focus40|care|managed/.test(x))return 'care_2027';if(/decision/.test(x))return 'decision_2027';
+if(/consult/.test(x))return 'consult';if(/whattime/.test(x))return 'consult';if(/liveklass/.test(x))return 'ebook_free';return 'lead_'+SITE;}
+function target(u){var x=u.hostname;return /^(www\.)?allinoneedu\.net$/.test(x)||/liveklass\.com$/.test(x)||/whattime\.co\.kr$/.test(x);}
+function deco(a){try{var u=new URL(a.getAttribute('href'),location.href);if(!/^https?:$/.test(u.protocol)||!target(u))return;
+if(!u.searchParams.get('utm_source')){u.searchParams.set('utm_source',SITE);u.searchParams.set('utm_medium',TEACH?'teacher_page':'lead_page');u.searchParams.set('utm_campaign',camp(u));}
+if(!u.searchParams.get('utm_content'))u.searchParams.set('utm_content',PAGE+'__'+IN);a.href=u.toString();}catch(e){}}
+function all(){var L=document.querySelectorAll('a[href]');for(var i=0;i<L.length;i++)deco(L[i]);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);else all();
+document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closest?ev.target.closest('a[href]'):null;if(!a)return;deco(a);
+try{var u=new URL(a.href,location.href),x=u.hostname+u.pathname,t='other';
+if(/\.pdf$/i.test(u.pathname)||a.hasAttribute('download'))t='pdf';else if(/kakao/.test(u.hostname))t='kakao';
+else if(/whattime|consult/.test(x))t='consult';else if(/jungsi|focus40|care|decision|payment/.test(x)&&/^(www\.)?allinoneedu\.net$/.test(u.hostname))t='program';
+else if(/liveklass/.test(u.hostname))t='liveklass';else if(/^(www\.)?allinoneedu\.net$/.test(u.hostname))t='homepage';else if(/allinoneedu\.net$/.test(u.hostname))t='other_page';
+if(t==='other'&&u.hostname===location.hostname)return;
+gtag('event','cta_click',{cta_type:t,site:SITE,page_key:PAGE,link_domain:u.hostname,link_url:u.origin+u.pathname,link_text:(a.innerText||'').trim().slice(0,60),in_source:IN});
+if(PIXEL&&window.fbq){if(t==='pdf')fbq('track','Lead',{content_name:SITE+'_'+PAGE});else if(t==='kakao')fbq('trackCustom','KakaoChannelAdd',{site:SITE});else if(t==='consult'||t==='program')fbq('trackCustom','ConsultationCTA',{site:SITE,cta:t});}}catch(e){}},true);
+})();
+</script>
+<!-- aio-track:end -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>2027 구독형 설명회 얼리버드 선물 · 학년별 프로그램 | 올인원에듀</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Pretendard,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;background:#F5F3EE;color:#071D2B;line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased;word-break:keep-all}
+.wrap{max-width:880px;margin:0 auto;padding:28px 20px 56px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header img{height:28px;display:block}
+header small{font-size:13px;color:#2B5A91;font-weight:700}
+.hero{margin:32px 0 24px;border-top:2px solid #071D2B;padding-top:22px}
+.kicker{color:#2B5A91;font-weight:700;font-size:15px}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.25;font-weight:800;margin:8px 0 14px;letter-spacing:-.02em}
+.lead{font-size:17px}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid #d9d4c8;border-radius:12px;padding:20px;text-decoration:none;color:#071D2B}
+.card:hover{border-color:#4D86C6}
+.lb span{display:inline-block;color:#2B5A91;font-weight:700;border:1px solid #4D86C6;border-radius:999px;padding:1px 12px;font-size:14px}
+.card h2{font-size:20px;line-height:1.35;margin:12px 0 8px}
+.card p{font-size:15px;color:#3a4a57;flex:1}
+.go{margin-top:16px;background:#071D2B;color:#fff;text-align:center;border-radius:8px;padding:12px;font-weight:700;font-size:16px}
+.note{margin-top:28px;background:#fff;border:1px solid #d9d4c8;border-radius:12px;padding:18px 20px;font-size:15px}
+.note b{display:block;margin-bottom:4px}
+.cta{display:inline-block;margin-top:12px;color:#2B5A91;font-weight:700;text-decoration:underline}
+footer{margin-top:32px;font-size:14px;color:#3a4a57;border-top:1px solid #d9d4c8;padding-top:16px}</style>
+</head>
+<body><div class="wrap">
+<header><img src="img/logo.png" alt="올인원에듀"><small>2027 구독형 설명회 얼리버드 회원 전용</small></header>
+<section class="hero"><div class="kicker">얼리버드 두 번째 선물</div><h1>학년별 프로그램 4종</h1>
+<p class="lead">지난주 받으신 학년별 자료를 우리 아이에게 바로 대어 볼 수 있도록 프로그램으로 만들었습니다. 자녀 학년의 프로그램을 열어 주세요. 입력하신 내용은 이 기기에만 저장됩니다.</p></section>
+<div class="grid"><a class="card" href="g3/"><div class="lb"><span>예비 고3 · N수</span></div><h2>2028 주력 전형 판정기</h2><p>질문 20개에 답하면 교과·종합·논술·정시 가운데 주력과 보험 전형을 보여 드립니다. 30개 대학을 그 전형 인원 순으로 보고, N수생이면 졸업생이 지원할 수 없는 전형은 빼고 봅니다.</p><div class="go">프로그램 열기</div></a><a class="card" href="g2/"><div class="lb"><span>예비 고2</span></div><h2>희망 학과 선택과목 점검기</h2><p>희망 학과와 들을 과목을 고르면 대학 권장과목을 채웠는지, 빠진 영역은 없는지 표시합니다. 과목마다 수행평가 비율과 자주 나오는 과제 유형도 함께 봅니다.</p><div class="go">프로그램 열기</div></a><a class="card" href="g1/"><div class="lb"><span>예비 고1</span></div><h2>우리 학교 고1 수행평가 달력</h2><p>학교 이름을 검색하면 1학년 1학기 수행평가를 3월부터 7월까지 달력으로 보여 드립니다. 과제가 몰리는 달을 확인하고, 과제마다 준비 체크를 해 둘 수 있습니다.</p><div class="go">프로그램 열기</div></a><a class="card" href="mid/"><div class="lb"><span>중학생</span></div><h2>우리 학교 숫자 카드 계산기 · 입시 제도 달력</h2><p>후보 고등학교의 숫자 여섯 개를 넣으면 1등급 자리 수와 그 학교 생활을 읽는 문장이 나옵니다. 자녀 학년의 입시 제도가 언제 정해지는지도 날짜로 보여 드립니다.</p><div class="go">프로그램 열기</div></a></div>
+<div class="note"><b>함께 보시면 좋습니다</b>1월 16일 받으신 학년별 자료와 같은 데이터로 만들었습니다. 자료에서 읽는 법을 보고, 프로그램으로 우리 아이 값을 확인하시면 됩니다. 예비 고1은 고교 배정 발표 뒤 카카오톡 채널 「올인원에듀」로 배정 학교를 알려 주시면 학교 맞춤판을 보내드립니다.<br><a class="cta" href="https://allinoneedu.liveklass.com/p/new-38?utm_source=gift_tool&utm_medium=tool&utm_campaign=subscribe_2027&utm_content=hub">2027 구독형 설명회 안내 보기</a></div>
+<footer>학교알리미 공시와 각 대학 발표 기준이며, 새 자료가 나오면 바뀔 수 있습니다.<br>이 프로그램은 2027 구독형 설명회 얼리버드 회원님만을 위해 만들었습니다. 링크를 다른 분께 넘기지 말아 주세요.<br>문의 070-7666-9507 · 올인원에듀</footer>
+</div></body></html>
