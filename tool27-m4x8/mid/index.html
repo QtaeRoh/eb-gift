@@ -1,0 +1,367 @@
+<!doctype html><html lang="ko"><head>
+<!-- aio-track:start (올인원 자료 페이지 추적 v1 2026-12-08: GA4 G-D3Z0P8VQ6G + 메타 픽셀 + 홈페이지·라이브클래스·예약 링크 꼬리표) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D3Z0P8VQ6G"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+(function(){
+var PIXEL=true;
+var h=location.hostname,seg=location.pathname.split('/').filter(Boolean);
+var SITE=/allinoneedu\.net$/.test(h)?h.split('.')[0]:(/github\.io$/.test(h)&&seg.length?seg[0]:h.split('.')[0]);
+SITE=(SITE||'site').toLowerCase().replace(/[^a-z0-9]+/g,'_');
+var TEACH=/^(areum|decision|goeun|hyuncheol|jasmine|kyunghee|pentakill|saerom|seokhoon|sujung|yongsik|yunju)$/.test(SITE);
+var pp=seg.slice(/github\.io$/.test(h)?1:0).join('_').replace(/\.html?$/,'');
+var PAGE=(pp||'home').toLowerCase().replace(/[^a-z0-9]+/g,'_').slice(0,40);
+var q=new URLSearchParams(location.search),IN='direct';
+try{if(q.get('utm_source')){sessionStorage.setItem('aio_in',q.get('utm_source'));}IN=sessionStorage.getItem('aio_in')||'';}catch(e){IN=q.get('utm_source')||'';}
+if(!IN){try{var rh=document.referrer?new URL(document.referrer).hostname:'';IN=!rh?'direct':(/allinoneedu\.net$/.test(rh)?'internal':'ref_'+rh.replace(/^www\./,'').split('.')[0]);}catch(e){IN='direct';}}
+IN=IN.toLowerCase().replace(/[^a-z0-9]+/g,'_').slice(0,30);
+gtag('js',new Date());gtag('config','G-D3Z0P8VQ6G',{site:SITE,page_key:PAGE});
+if(PIXEL){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2283027713094000');fbq('track','PageView');}
+function camp(u){var x=u.hostname+u.pathname;
+if(/jungsi/.test(x))return 'jungsi3_2027';if(/focus40|care|managed/.test(x))return 'care_2027';if(/decision/.test(x))return 'decision_2027';
+if(/consult/.test(x))return 'consult';if(/whattime/.test(x))return 'consult';if(/liveklass/.test(x))return 'ebook_free';return 'lead_'+SITE;}
+function target(u){var x=u.hostname;return /^(www\.)?allinoneedu\.net$/.test(x)||/liveklass\.com$/.test(x)||/whattime\.co\.kr$/.test(x);}
+function deco(a){try{var u=new URL(a.getAttribute('href'),location.href);if(!/^https?:$/.test(u.protocol)||!target(u))return;
+if(!u.searchParams.get('utm_source')){u.searchParams.set('utm_source',SITE);u.searchParams.set('utm_medium',TEACH?'teacher_page':'lead_page');u.searchParams.set('utm_campaign',camp(u));}
+if(!u.searchParams.get('utm_content'))u.searchParams.set('utm_content',PAGE+'__'+IN);a.href=u.toString();}catch(e){}}
+function all(){var L=document.querySelectorAll('a[href]');for(var i=0;i<L.length;i++)deco(L[i]);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);else all();
+document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closest?ev.target.closest('a[href]'):null;if(!a)return;deco(a);
+try{var u=new URL(a.href,location.href),x=u.hostname+u.pathname,t='other';
+if(/\.pdf$/i.test(u.pathname)||a.hasAttribute('download'))t='pdf';else if(/kakao/.test(u.hostname))t='kakao';
+else if(/whattime|consult/.test(x))t='consult';else if(/jungsi|focus40|care|decision|payment/.test(x)&&/^(www\.)?allinoneedu\.net$/.test(u.hostname))t='program';
+else if(/liveklass/.test(u.hostname))t='liveklass';else if(/^(www\.)?allinoneedu\.net$/.test(u.hostname))t='homepage';else if(/allinoneedu\.net$/.test(u.hostname))t='other_page';
+if(t==='other'&&u.hostname===location.hostname)return;
+gtag('event','cta_click',{cta_type:t,site:SITE,page_key:PAGE,link_domain:u.hostname,link_url:u.origin+u.pathname,link_text:(a.innerText||'').trim().slice(0,60),in_source:IN});
+if(PIXEL&&window.fbq){if(t==='pdf')fbq('track','Lead',{content_name:SITE+'_'+PAGE});else if(t==='kakao')fbq('trackCustom','KakaoChannelAdd',{site:SITE});else if(t==='consult'||t==='program')fbq('trackCustom','ConsultationCTA',{site:SITE,cta:t});}}catch(e){}},true);
+})();
+</script>
+<!-- aio-track:end -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>우리 학교 숫자 카드 계산기 + 입시 제도 달력 | 올인원에듀</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:#F5F3EE;color:#071D2B;font-size:16px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+a{color:#2B5A91}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header.top{border-bottom:1px solid #D9D4C7;background:#F5F3EE}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+header.top img{height:30px;width:auto;display:block}
+.only{font-size:13px;color:#2B5A91;border:1px solid #4D86C6;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.hero{padding:36px 0 24px}
+.kick{font-size:14px;font-weight:700;color:#2B5A91;letter-spacing:.02em}
+h1{font-size:30px;line-height:1.3;font-weight:800;margin:8px 0 12px;letter-spacing:-.02em}
+.lead{font-size:16px;color:#33424F}
+.link-note{margin-top:14px;font-size:14px;color:#33424F;background:#fff;border:1px solid #E3DED2;border-radius:10px;padding:12px 14px}
+.tabs{display:flex;gap:8px;margin:8px 0 0;position:sticky;top:0;z-index:5;background:#F5F3EE;padding:10px 0;border-bottom:1px solid #D9D4C7}
+.tabs button{flex:1;font:inherit;font-size:15px;font-weight:700;padding:12px 10px;border-radius:10px;border:1px solid #071D2B;background:#fff;color:#071D2B;cursor:pointer}
+.tabs button[aria-selected=true]{background:#071D2B;color:#fff}
+section.panel{padding:24px 0 8px}
+section.panel[hidden]{display:none}
+h2{font-size:22px;line-height:1.35;font-weight:800;margin:6px 0 10px;letter-spacing:-.01em}
+h3{font-size:18px;font-weight:800;margin:26px 0 10px}
+.box{background:#fff;border:1px solid #E3DED2;border-radius:14px;padding:18px}
+.step{display:flex;gap:10px;align-items:baseline;margin:22px 0 10px}
+.step b{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:28px;border-radius:50%;background:#071D2B;color:#fff;font-size:14px}
+.step span{font-size:18px;font-weight:800}
+.schtabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.schtabs button{font:inherit;font-size:15px;padding:9px 14px;border-radius:999px;border:1px solid #4D86C6;background:#fff;color:#2B5A91;cursor:pointer;font-weight:700}
+.schtabs button[aria-selected=true]{background:#4D86C6;color:#fff}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:15px;font-weight:700;margin-bottom:6px}
+.field .hint{display:block;font-size:13px;color:#5A6673;font-weight:400;margin-top:4px}
+.field input,.field select{width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1px solid #B9C3CE;border-radius:10px;background:#fff;color:#071D2B}
+.field input:focus,.field select:focus{outline:2px solid #4D86C6;outline-offset:1px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.row-btn{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.btn{font:inherit;font-size:15px;font-weight:700;padding:11px 16px;border-radius:10px;border:1px solid #071D2B;background:#071D2B;color:#fff;cursor:pointer}
+.btn.ghost{background:#fff;color:#071D2B}
+.areasel{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.areasel select{flex:1;min-width:0}
+.res{margin-top:6px}
+.rcard{background:#fff;border:1px solid #E3DED2;border-radius:14px;padding:16px 18px;margin-bottom:14px}
+.rcard .rh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:2px solid #071D2B;padding-bottom:8px;margin-bottom:10px}
+.rcard .rh b{font-size:18px}
+.rcard .rh span{font-size:13px;color:#5A6673}
+.item{padding:10px 0;border-bottom:1px solid #EEE9DD}
+.item:last-child{border-bottom:0}
+.item .t{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.item .t em{font-style:normal;font-size:15px;font-weight:700}
+.item .t strong{font-size:20px;font-weight:800;white-space:nowrap}
+.item .b{font-size:13px;color:#2B5A91;margin-top:2px}
+.item p{font-size:15px;color:#33424F;margin-top:4px}
+.empty{font-size:15px;color:#5A6673;padding:12px 0}
+.callout{background:#071D2B;color:#fff;border-radius:12px;padding:14px 16px;margin-top:10px;font-size:15px}
+.callout b{color:#fff}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid #E3DED2;border-radius:12px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:10px 10px;border-bottom:1px solid #EEE9DD;text-align:left;vertical-align:top}
+th{background:#071D2B;color:#fff;font-weight:700;font-size:14px;white-space:nowrap}
+td.num{white-space:nowrap;font-weight:700}
+td.base{color:#2B5A91;white-space:nowrap}
+.cmp td:first-child{font-weight:700;white-space:nowrap}
+.howto table{min-width:640px}
+details{background:#fff;border:1px solid #E3DED2;border-radius:12px;padding:12px 16px;margin-top:10px}
+details summary{cursor:pointer;font-weight:700;font-size:15px}
+ol.talk{padding-left:22px}
+ol.talk li{margin-bottom:10px;font-size:15px}
+.grades{display:flex;gap:8px}
+.grades button{flex:1;font:inherit;font-size:16px;font-weight:800;padding:14px 8px;border-radius:12px;border:1px solid #071D2B;background:#fff;color:#071D2B;cursor:pointer}
+.grades button[aria-selected=true]{background:#071D2B;color:#fff}
+.gcard{background:#fff;border:1px solid #E3DED2;border-radius:14px;padding:18px;margin-top:14px}
+.gcard .big{font-size:28px;font-weight:800;line-height:1.2}
+.gcard .sub{font-size:15px;color:#33424F}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.kv div{background:#F5F3EE;border-radius:10px;padding:10px 12px}
+.kv em{display:block;font-style:normal;font-size:13px;color:#5A6673}
+.kv b{display:block;font-size:16px}
+.dday{display:inline-block;font-size:15px;font-weight:800;color:#fff;background:#C62828;border-radius:8px;padding:3px 10px;margin-top:8px}
+.dday.past{background:#5A6673}
+.tl{list-style:none;margin-top:6px}
+.tl li{display:grid;grid-template-columns:118px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid #E3DED2}
+.tl li.dim{opacity:.5}
+.tl .w{font-size:14px;font-weight:800}
+.tl .w .dd{display:block;font-size:13px;color:#C62828;font-weight:800;margin-top:2px}
+.tl .x{font-size:15px;font-weight:700}
+.tl .m{font-size:14px;color:#33424F;margin-top:2px}
+.tag{display:inline-block;font-size:13px;font-weight:700;border-radius:6px;padding:1px 8px;margin-right:6px;white-space:nowrap}
+.k0{background:#071D2B;color:#fff}.k1{background:#4D86C6;color:#fff}.k2{background:#E3ECF6;color:#2B5A91}.k3{background:#EAE6DC;color:#33424F}
+.status div{display:grid;grid-template-columns:88px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid #EEE9DD;font-size:15px}
+.status div:last-child{border-bottom:0}
+.memo .field input{font-size:15px}
+.note{font-size:13px;color:#5A6673;margin-top:10px}
+.cta{margin:34px 0 10px;background:#fff;border:1px solid #071D2B;border-radius:14px;padding:20px}
+.cta p{font-size:15px;color:#33424F;margin:6px 0 14px}
+.cta a.btn{display:inline-block;text-decoration:none}
+footer{border-top:1px solid #D9D4C7;margin-top:30px;padding:22px 0 40px;font-size:13px;color:#5A6673}
+footer p{margin-bottom:6px}
+footer img{height:24px;width:auto;margin-bottom:10px;display:block}
+@media (min-width:760px){
+  h1{font-size:40px}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+  .kv{grid-template-columns:repeat(4,1fr)}
+  .tl li{grid-template-columns:170px 1fr}
+}
+@media (max-width:380px){.grid2{grid-template-columns:1fr}}
+</style>
+</head><body>
+<header class="top"><div class="wrap"><img src="img/logo.png" alt="올인원에듀"><span class="only">2027 구독형 설명회 얼리버드 회원 전용</span></div></header>
+<main class="wrap">
+  <div class="hero">
+    <div class="kick">중1·중2·중3 학부모님께</div>
+    <h1>우리 학교 숫자 카드 계산기<br>+ 입시 제도 달력</h1>
+    <p class="lead">후보 고등학교의 숫자 여섯 개를 넣으면, 그 학교에서 생활하면 어떤 일이 생기는지 문장으로 보여 드립니다. 우리 아이 학년의 입시 제도가 언제 정해지는지도 한 화면에서 확인하실 수 있습니다.</p>
+    <p class="link-note">1월 16일 받으신 『우리 동네 고등학교 숫자 카드』의 PART 3 빈 카드를 화면에서 채우는 도구입니다. 숫자 읽는 법은 자료 PART 1과 같습니다.</p>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" id="tab-calc" aria-selected="true" aria-controls="p-calc">숫자 카드 계산기</button>
+    <button role="tab" id="tab-cal" aria-selected="false" aria-controls="p-cal">입시 제도 달력</button>
+  </nav>
+
+  <section class="panel" id="p-calc" role="tabpanel">
+    <div class="step"><b>1</b><span>학교알리미에서 숫자 찾기</span></div>
+    <p class="lead">학교알리미(www.schoolinfo.go.kr)에서 학교 이름을 검색한 뒤 아래 「찾는 곳」을 따라가면 10분이면 채울 수 있습니다. 교과별 학업성취는 학교마다 숫자 6자리(보안문자)를 입력해야 열립니다.</p>
+    <details class="howto"><summary>숫자 여섯 개, 어디서 찾나요?</summary>
+      <div class="tablewrap" style="margin-top:10px"><table>
+        <tr><th>숫자</th><th>무엇을 말하나</th><th>찾는 곳</th></tr>
+        <tr><td>① 1학년 학생 수</td><td>한 과목 1등급 자리 수. 5등급제 1등급은 수강생의 10%입니다.</td><td>학생현황 → 학년별·학급별 학생수</td></tr>
+        <tr><td>② 공통수학1 평균</td><td>시험 난이도. 평균이 낮으면 시험이 어렵게 나오는 학교입니다.</td><td>학업성취사항 → 교과별 학업성취 사항 (보안문자 입력)</td></tr>
+        <tr><td>③ A 비율</td><td>성취도 A를 받은 학생 비율. A와 1등급은 다릅니다.</td><td>같은 화면의 성취도별 분포비율 A~E</td></tr>
+        <tr><td>④ 4년제 대학 진학률</td><td>졸업생이 그해 4년제 대학에 등록한 비율</td><td>학생현황 → 졸업생의 진로 현황 (11월 공시)</td></tr>
+        <tr><td>⑤ 졸업생 「기타」 비율</td><td>진학·취업이 아닌 졸업생. 재수·반수, 군입대, 미상이 섞여 있고 대부분 재수로 봅니다.</td><td>같은 화면의 「기타」 칸</td></tr>
+        <tr><td>⑥ 1학년 학업중단율</td><td>1학년 중 자퇴 등으로 학교를 그만둔 학생 비율</td><td>학생현황 → 학업중단 학생 수</td></tr>
+      </table></div>
+    </details>
+
+    <div class="step"><b>2</b><span>후보 학교 숫자 넣기 (최대 3곳)</span></div>
+    <div class="box">
+      <div class="schtabs" id="schtabs" role="tablist"></div>
+      <div class="field"><label for="f-name">학교 이름</label><input id="f-name" type="text" maxlength="30" placeholder="예: 후보 1 고등학교"></div>
+      <div class="field"><label for="f-area">학군 참고값 불러오기 <span class="hint">학교 숫자를 아직 못 찾았다면, 7개 학군 카드 값을 임시로 넣어 볼 수 있습니다. 학생 수는 학교마다 달라 비워 둡니다.</span></label>
+        <div class="areasel"><select id="f-area"><option value="">학군 선택</option></select><button class="btn ghost" type="button" id="b-area">불러오기</button></div></div>
+      <div class="grid2">
+        <div class="field"><label for="f-students">① 1학년 학생 수 (명)</label><input id="f-students" type="number" inputmode="numeric" min="0" max="1500" step="1"></div>
+        <div class="field"><label for="f-mavg">② 공통수학1 평균 (점)</label><input id="f-mavg" type="number" inputmode="decimal" min="0" max="100" step="0.1"></div>
+        <div class="field"><label for="f-ma">③ 공통수학1 A 비율 (%)</label><input id="f-ma" type="number" inputmode="decimal" min="0" max="100" step="0.1"></div>
+        <div class="field"><label for="f-ka">③ 공통국어1 A 비율 (%)</label><input id="f-ka" type="number" inputmode="decimal" min="0" max="100" step="0.1"></div>
+        <div class="field"><label for="f-univ">④ 4년제 진학률 (%)</label><input id="f-univ" type="number" inputmode="decimal" min="0" max="100" step="0.1"></div>
+        <div class="field"><label for="f-gita">⑤ 졸업생 「기타」 (%)</label><input id="f-gita" type="number" inputmode="decimal" min="0" max="100" step="0.1"></div>
+        <div class="field"><label for="f-drop">⑥ 1학년 학업중단율 (%)</label><input id="f-drop" type="number" inputmode="decimal" min="0" max="100" step="0.01"></div>
+      </div>
+      <div class="row-btn"><button class="btn ghost" type="button" id="b-clear">이 학교 지우기</button></div>
+      <p class="note">넣은 숫자는 이 기기 브라우저에만 저장되고 어디로도 보내지지 않습니다.</p>
+    </div>
+
+    <div class="step"><b>3</b><span>이 학교에서 생활하면 생기는 일</span></div>
+    <p class="lead">숫자는 학교의 좋고 나쁨이 아니라 그 학교의 생활을 미리 보여 줍니다. 같은 숫자도 아이에 따라 장점이 되기도, 부담이 되기도 합니다.</p>
+    <div class="res" id="res"></div>
+
+    <div class="step"><b>4</b><span>후보 학교 나란히 보기</span></div>
+    <div class="tablewrap"><table class="cmp" id="cmp"></table></div>
+    <p class="note">기준값: 학생 수·4년제 진학률·「기타」·학업중단은 전국 일반고 학교별 중앙값, 수학 평균·A 비율은 7개 학군 96개교 표본 중앙값입니다. 학업성취 표본은 2026학년도 1학년 1학기(2026년 9월 공시), 진로 현황은 2025년 2월 졸업자, 학업중단은 2025학년도 기준입니다.</p>
+
+    <h3>채운 뒤 아이와 이야기할 세 가지</h3>
+    <ol class="talk">
+      <li><b>1등급 자리</b>가 20명 안팎인 학교와 7명인 학교는 같은 실력이라도 내신 성적표가 달라집니다. 우리 아이는 큰 학교와 작은 학교 중 어디서 더 힘을 낼까요?</li>
+      <li><b>평균과 A 비율</b>이 모두 낮은 학교는 시험이 어렵게 나오는 학교입니다. 중학교 때 90점 이상이면 모두 A였던 것과 다르게, 고등학교 첫 시험 점수에 놀라지 않도록 미리 이야기해 두세요.</li>
+      <li><b>「기타」와 1학년 학업중단</b>이 높은 학교라면 1학년 1학기 성적을 받은 뒤 흔들리는 친구가 많다는 뜻입니다. 「1학기 성적이 기대보다 낮아도 끝이 아니다」를 미리 정해 두면 도움이 됩니다.</li>
+    </ol>
+
+    <h3>7개 학군 숫자 카드 (참고)</h3>
+    <div class="tablewrap"><table id="areatbl"></table></div>
+    <p class="note">학업성취(평균·A 비율)는 각 학군 일반고·자사고의 학교별 값 중앙값, 진학률·「기타」·학업중단은 그 시군구 일반고를 합산한 값입니다. 「상위 목록 밖」은 학업중단율 시군구 상위 목록(4.6% 이상)에 들지 않은 곳입니다. 같은 학군 안에서도 공통수학1 A 비율이 0%인 학교와 89.3%인 학교가 함께 있어, 학군보다 학교 차이가 훨씬 큽니다.</p>
+  </section>
+
+  <section class="panel" id="p-cal" role="tabpanel" hidden>
+    <h2>우리 아이 학년의 입시 제도, 언제 정해지나</h2>
+    <p class="lead">대입 제도는 한 번에 정해지지 않고 단계별로 공표됩니다. 수능의 과목·평가 방법을 바꾸려면 입학연도 4년 전 학년도가 시작되기 전(3월 1일 전)까지 공표해야 합니다(고등교육법 제34조의5, 「4년 예고제」).</p>
+    <div class="step"><b>1</b><span>자녀 학년 고르기 (2026년 12월 기준)</span></div>
+    <div class="grades" id="grades" role="tablist"></div>
+    <div class="gcard" id="gcard"></div>
+
+    <div class="step"><b>2</b><span>앞으로 18개월, 이 날짜만 기억하세요</span></div>
+    <p class="note" style="margin-top:0">고른 학년과 관계있는 날짜는 진하게, 나머지는 흐리게 보여 드립니다.</p>
+    <ul class="tl" id="tl"></ul>
+    <p class="note">공표 기한은 법 조문으로 계산한 날짜입니다. 관계 법령이 바뀌거나 재난이 생기면 예외가 있어 「확정」으로 보지는 않습니다. 기본사항·시행계획 날짜는 해마다의 발표 관행입니다.</p>
+
+    <h3>지금까지 확정된 것과 아직 아닌 것 (2026년 12월 15일 기준)</h3>
+    <div class="box status">
+      <div><span><span class="tag k0">확정</span></span><span>고교 내신 5등급 상대평가 + 성취도(A~E) 함께 기재, 사회·과학 융합선택 과목은 성취도만 기재(2028 대입 개편, 지금 고2부터). 지금 고1(2029학년도)까지 통합형 수능.</span></div>
+      <div><span><span class="tag k2">논의 중</span></span><span>내신·수능 절대평가 전환, 수능 서·논술형 평가 도입, 대입 시기 조정. 국가교육위원회 대학입학제도 특별위원회가 검토 중이며 적용 학년은 정해지지 않았습니다.</span></div>
+      <div><span><span class="tag k1">발표 전</span></span><span>지금 중3 이하가 치를 수능의 날짜와 세부 체제</span></div>
+    </div>
+
+    <h3>발표가 나오면 여기에 적어 두세요</h3>
+    <div class="box memo" id="memo"></div>
+    <div class="callout"><b>다음 할 일</b> 발표가 나오면 구독형 설명회 중등 강의에서 학년별로 무엇이 바뀌고 무엇이 그대로인지 바로 정리해 드립니다. 발표 전까지는 「지금 확정된 체제(5등급제·고교학점제)로 준비하고, 바뀌면 고친다」가 가장 안전합니다.</div>
+  </section>
+
+  <div class="cta">
+    <b style="font-size:18px">2027 구독형 설명회</b>
+    <p>숫자 카드로 후보 학교를 좁혔다면, 그다음은 우리 아이 학년의 입시 일정에 맞춰 준비 순서를 정하는 일입니다.</p>
+    <a class="btn" href="https://allinoneedu.liveklass.com/p/new-38?utm_source=gift_tool&utm_medium=tool&utm_campaign=subscribe_2027&utm_content=mid_tool" target="_blank" rel="noopener">설명회 안내 보기</a>
+  </div>
+</main>
+<footer><div class="wrap">
+  <img src="img/logo.png" alt="올인원에듀">
+  <p>학교알리미 공시자료와 법 조문·공식 일정(2026년 12월 15일 기준)을 바탕으로 올인원에듀가 정리했습니다. 공시와 일정은 바뀔 수 있습니다.</p>
+  <p>이 프로그램은 2027 구독형 설명회 얼리버드 회원님만을 위해 만들었습니다. 다른 분께 링크를 넘기지 말아 주세요.</p>
+  <p>문의 대표전화 070-7666-9507</p>
+</div></footer>
+<script>
+(function(){
+var D={"areas": [{"name": "서울 강남구 (대치)", "n": 16, "mavg": 73.6, "ma": 21.7, "ka": 26.4, "gita": 48.1, "univ": 45.0, "drop": 4.82}, {"name": "서울 서초구", "n": 10, "mavg": 71.3, "ma": 26.3, "ka": 32.5, "gita": 49.2, "univ": 41.9, "drop": 5.33}, {"name": "서울 양천구 (목동)", "n": 12, "mavg": 71.5, "ma": 19.5, "ka": 19.9, "gita": 39.2, "univ": 44.1, "drop": null}, {"name": "서울 노원구 (중계)", "n": 17, "mavg": 68.1, "ma": 23.4, "ka": 28.2, "gita": 31.9, "univ": 50.2, "drop": null}, {"name": "경기 성남 분당구", "n": 18, "mavg": 68.8, "ma": 26.1, "ka": 18.2, "gita": 36.4, "univ": 51.8, "drop": 4.88}, {"name": "대구 수성구", "n": 12, "mavg": 69.5, "ma": 24.1, "ka": 26.7, "gita": 27.8, "univ": 65.1, "drop": null}, {"name": "인천 연수구 (송도)", "n": 11, "mavg": 67.8, "ma": 38.0, "ka": 24.9, "gita": 25.2, "univ": 53.7, "drop": null}], "base": {"students": {"med": 208, "p10": 69, "p90": 334}, "mavg": {"med": 69.5, "min": 54.0, "max": 87.4}, "ma": 24.5, "ka": 23.4, "a6": 25.7, "univ": {"med": 67.4, "p10": 45.3, "p90": 84.1, "nat": 63.5}, "gita": {"med": 16.2, "p90": 34.5, "nat": 19.5}, "drop": {"med": 2.74, "p90": 5.94, "nat1": 3.16, "nat3": 0.24}}, "grades": [{"key": "m3", "label": "지금 중3", "hs": "2027년 3월", "year": "2030학년도", "deadline": null, "deadlineText": "2026년 2월 28일 (지남, 바꾼다는 공표 없음)", "basic": "2027년 8월 말 전후", "plan": "2028년 4월 말 전후", "todo": "현행 2028 체제(내신 5등급제, 통합형 수능)의 연장으로 준비"}, {"key": "m2", "label": "지금 중2", "hs": "2028년 3월", "year": "2031학년도", "deadline": "2027-02-28", "deadlineText": "2027년 2월 28일", "basic": "2028년 8월 말 전후", "plan": "2029년 4월 말 전후", "todo": "12월 말 시안과 2027년 2월까지의 공표 여부를 확인"}, {"key": "m1", "label": "지금 중1", "hs": "2029년 3월", "year": "2032학년도", "deadline": "2028-02-29", "deadlineText": "2028년 2월 29일", "basic": "2029년 8월 말 전후", "plan": "2030년 4월 말 전후", "todo": "2027년 3월 확정되는 국가교육발전계획의 대입 방향이 반영될 수 있는 학년"}], "timeline": [{"when": "2026년 12월 말", "date": null, "what": "국가교육위원회 「2028~2037 국가교육발전계획」 시안 공개 예정", "kind": "예정", "mean": "시안에 담길 대입 과제: 내신·수능 절대평가 전환, 서·논술형 평가 도입·확대, 대입 시기 조정. 적용 학년은 정해지지 않았습니다.", "for": ["m1", "m2", "m3"]}, {"when": "2027년 1월 말", "date": "2027-01-28", "what": "고교 배정 발표 (서울 일반고 1월 28일, 인천 1월 15일)", "kind": "확정", "mean": "지금 중3", "for": ["m3"]}, {"when": "2027년 2월 28일", "date": "2027-02-28", "what": "지금 중2(2031학년도) 수능 변경 공표 기한", "kind": "법정 기한", "mean": "이날까지 공표가 없으면 지금 중2도 현행 체제로 볼 가능성이 커집니다.", "for": ["m2"]}, {"when": "2027년 3월 말", "date": null, "what": "국가교육발전계획 최종 확정 목표", "kind": "예정", "mean": "확정 뒤 교육부가 후속 대입 개편안을 따로 마련해야 실제 입시에 반영됩니다.", "for": ["m1", "m2", "m3"]}, {"when": "2027년 4월", "date": null, "what": "고교 평가계획·교육과정 편성표 공시", "kind": "매년", "mean": "지금 중3이 입학한 학교의 1학년 수행평가 계획 확인", "for": ["m3"]}, {"when": "2027년 8월 말 전후", "date": null, "what": "2030학년도 대입전형 기본사항 발표(대교협)", "kind": "매년 관행", "mean": "지금 중3 대입의 공통 기준·일정", "for": ["m3"]}, {"when": "2028년 2월 29일", "date": "2028-02-29", "what": "지금 중1(2032학년도) 수능 변경 공표 기한", "kind": "법정 기한", "mean": "", "for": ["m1"]}, {"when": "2028년 4월 말 전후", "date": null, "what": "2030학년도 대학별 전형 시행계획", "kind": "매년 관행", "mean": "지금 중3 대입의 대학별 전형이 처음 나오는 날", "for": ["m3"]}]};
+var KEY='aio_mid_tool_v1';
+var st={cur:0,schools:[{},{},{}],grade:'m2',memo:{}};
+try{var sv=JSON.parse(localStorage.getItem(KEY)||'null');if(sv&&sv.schools&&sv.schools.length===3){st=Object.assign(st,sv);}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}}
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function num(v){if(v===''||v===null||v===undefined)return null;var n=parseFloat(v);return isNaN(n)?null:n;}
+function f1(n){return (Math.round(n*10)/10).toString();}
+var B=D.base;
+var FIELDS=['students','mavg','ma','ka','univ','gita','drop'];
+
+/* tabs */
+function showTab(w){var c=w==='calc';$('tab-calc').setAttribute('aria-selected',c);$('tab-cal').setAttribute('aria-selected',!c);$('p-calc').hidden=!c;$('p-cal').hidden=c;}
+$('tab-calc').onclick=function(){showTab('calc');};
+$('tab-cal').onclick=function(){showTab('cal');};
+
+/* school tabs */
+function schName(i){var s=st.schools[i];return (s.name&&s.name.trim())?s.name.trim():'후보 '+(i+1);}
+function drawSchTabs(){var h='';for(var i=0;i<3;i++){h+='<button type="button" role="tab" aria-selected="'+(i===st.cur)+'" data-i="'+i+'">'+esc(schName(i))+'</button>';}$('schtabs').innerHTML=h;
+  var bs=$('schtabs').querySelectorAll('button');for(var k=0;k<bs.length;k++){bs[k].onclick=function(){st.cur=+this.getAttribute('data-i');save();loadForm();drawSchTabs();};}}
+function loadForm(){var s=st.schools[st.cur];$('f-name').value=s.name||'';FIELDS.forEach(function(f){$('f-'+f).value=(s[f]===undefined||s[f]===null)?'':s[f];});}
+function readForm(){var s=st.schools[st.cur];s.name=$('f-name').value;FIELDS.forEach(function(f){var v=$('f-'+f).value;s[f]=v===''?null:v;});save();drawSchTabs();render();}
+['f-name'].concat(FIELDS.map(function(f){return 'f-'+f;})).forEach(function(id){$(id).addEventListener('input',readForm);});
+$('b-clear').onclick=function(){st.schools[st.cur]={};save();loadForm();drawSchTabs();render();};
+/* areas */
+var opt='<option value="">학군 선택</option>';D.areas.forEach(function(a,i){opt+='<option value="'+i+'">'+esc(a.name)+'</option>';});$('f-area').innerHTML=opt;
+$('b-area').onclick=function(){var i=$('f-area').value;if(i==='')return;var a=D.areas[+i];var s=st.schools[st.cur];
+  if(!s.name||!s.name.trim())s.name=a.name+' 학군 참고값';s.mavg=a.mavg;s.ma=a.ma;s.ka=a.ka;s.univ=a.univ;s.gita=a.gita;s.drop=a.drop===null?null:a.drop;save();loadForm();drawSchTabs();render();};
+
+function sentences(s){
+  var out=[],v;
+  v=num(s.students);
+  if(v!==null){var seat=Math.round(v*0.1);var p='한 과목에서 1등급은 약 '+seat+'명입니다. 전국 중앙값 학교(208명)는 약 21명입니다.';
+    if(v<=B.students.p10)p+=' 전국 하위 10%(69명 이하)에 드는 작은 학교라, 1등급 자리가 한 자릿수입니다.';
+    else if(v>=B.students.p90)p+=' 전국 상위 10%(334명 이상)에 드는 큰 학교라, 1등급 자리가 30명이 넘습니다.';
+    out.push({k:'① 1학년 학생 수',val:v+'명',base:'전국 중앙값 208명 · 1등급 약 21명',p:p,extra:'1등급 자리 약 '+seat+'명'});}
+  var mv=num(s.mavg);
+  if(mv!==null){var p2=mv<B.mavg.med?'7개 학군 표본 학교들보다 평균이 낮게 나옵니다. 시험이 어렵게 나오는 편이라, 중학교 때보다 낮은 첫 점수를 미리 이야기해 두면 좋습니다.':(mv>B.mavg.med?'7개 학군 표본 학교들보다 평균이 높게 나옵니다. 점수가 높아도 1등급은 수강생의 10%뿐이라 등급은 따로 봐야 합니다.':'7개 학군 표본 중앙값과 같습니다.');
+    out.push({k:'② 공통수학1 평균',val:f1(mv)+'점',base:'7개 학군 96개교 표본 중앙값 69.5점 (54.0~87.4)',p:p2});}
+  [['ma','③ 공통수학1 A 비율',B.ma],['ka','③ 공통국어1 A 비율',B.ka]].forEach(function(x){var a=num(s[x[0]]);if(a===null)return;var p3;
+    if(a>10){var share=Math.round((1-10/a)*100);p3='A를 받는 학생이 '+f1(a)+'%로 1등급(10%)보다 많습니다. A를 받은 학생 중 약 '+share+'%는 1등급이 아닙니다. 성적표의 A와 등급을 따로 읽어야 합니다.';}
+    else p3='A를 받는 학생이 '+f1(a)+'%로 1등급 비율(10%) 이하입니다. 이 학교에서는 A를 받기 자체가 쉽지 않습니다.';
+    out.push({k:x[1],val:f1(a)+'%',base:'7개 학군 표본 중앙값 '+x[2]+'%',p:p3});});
+  var u=num(s.univ),g=num(s.gita);
+  if(u!==null){var p4='졸업생 중 '+f1(u)+'%가 그해 4년제 대학에 등록했습니다.';
+    if(u<B.univ.med&&g!==null&&g>=B.gita.p90)p4+=' 진학률이 낮게 보이지만 「기타」(재수 추정)가 많은 학교입니다. 재수를 선택하는 문화가 숫자에 섞여 있을 수 있어 ⑤와 함께 읽어야 합니다.';
+    else if(u<=B.univ.p10)p4+=' 전국 하위 10%(45.3% 이하) 수준입니다. 졸업생 진로가 4년제 대학 말고도 다양한 학교일 수 있어 ⑤ 「기타」와 함께 확인해 보세요.';
+    else if(u>=B.univ.p90)p4+=' 전국 상위 10%(84.1% 이상) 수준으로, 졸업생 대부분이 그해 4년제 대학에 등록합니다.';
+    out.push({k:'④ 4년제 진학률',val:f1(u)+'%',base:'학교별 중앙값 67.4% · 전국 63.5%',p:p4});}
+  if(g!==null){var p5='졸업생 중 '+f1(g)+'%가 진학·취업이 아닌 「기타」입니다. 대부분 재수로 봅니다.';
+    if(g>=B.gita.p90)p5+=' 전국 상위 10%(34.5% 이상) 수준이라, 재수까지 염두에 둔 입시 문화가 있는 학교로 읽힙니다.';
+    else if(g<B.gita.med)p5+=' 전국 학교별 중앙값(16.2%)보다 낮아, 그해에 진로를 정하는 졸업생이 많은 편입니다.';
+    out.push({k:'⑤ 졸업생 「기타」',val:f1(g)+'%',base:'학교별 중앙값 16.2% · 전국 19.5%',p:p5});}
+  var d=num(s.drop);
+  if(d!==null){var p6='1학년 중 '+(Math.round(d*100)/100)+'%가 학교를 그만두었습니다.';
+    if(d>=B.drop.p90)p6+=' 전국 상위 10%(5.94% 이상) 수준입니다. 1학년 1학기 성적을 받은 뒤 진로를 바꾸는 학생이 많다는 뜻이라, 「1학기 성적이 기대보다 낮아도 끝이 아니다」를 미리 정해 두면 도움이 됩니다.';
+    else if(d>B.drop.med)p6+=' 전국 학교별 중앙값(2.74%)보다 높습니다. 1학년 1학기 성적표를 받은 뒤의 마음 준비를 함께 이야기해 두세요.';
+    else p6+=' 전국 학교별 중앙값(2.74%) 이하입니다.';
+    out.push({k:'⑥ 1학년 학업중단율',val:(Math.round(d*100)/100)+'%',base:'학교별 중앙값 2.74% · 전국 1학년 3.16%',p:p6});}
+  return out;}
+
+function render(){
+  var h='';
+  for(var i=0;i<3;i++){var s=st.schools[i];var it=sentences(s);if(!it.length)continue;
+    h+='<div class="rcard"><div class="rh"><b>'+esc(schName(i))+'</b><span>숫자 '+it.length+'개 입력</span></div>';
+    it.forEach(function(o){h+='<div class="item"><div class="t"><em>'+o.k+'</em><strong>'+o.val+'</strong></div><div class="b">비교 기준: '+o.base+(o.extra?' · '+o.extra:'')+'</div><p>'+o.p+'</p></div>';});
+    var mv=num(s.mavg),ma=num(s.ma);
+    if(mv!==null&&ma!==null&&mv<B.mavg.med&&ma<B.ma)h+='<div class="callout"><b>평균과 A 비율이 모두 낮은 학교</b>는 시험이 어렵게 나오는 학교입니다. 중학교 때 90점 이상이면 모두 A였던 것과 다르게, 고등학교 첫 시험 점수에 놀라지 않도록 미리 이야기해 두세요.</div>';
+    h+='</div>';}
+  $('res').innerHTML=h||'<p class="empty">위에 숫자를 하나라도 넣으면 여기에 문장이 나타납니다.</p>';
+  /* compare */
+  var rows=[['1학년 학생 수','students','명','208명'],['1등급 자리 (× 0.1)','seat','명','약 21명'],['공통수학1 평균','mavg','점','69.5점'],['공통수학1 A 비율','ma','%','24.5%'],['공통국어1 A 비율','ka','%','23.4%'],['4년제 진학률','univ','%','67.4%'],['졸업생 「기타」','gita','%','16.2%'],['1학년 학업중단율','drop','%','2.74%']];
+  var t='<tr><th>숫자</th>';for(var j=0;j<3;j++)t+='<th>'+esc(schName(j))+'</th>';t+='<th>기준</th></tr>';
+  rows.forEach(function(r){t+='<tr><td>'+r[0]+'</td>';for(var j=0;j<3;j++){var s=st.schools[j];var v;
+      if(r[1]==='seat'){var n=num(s.students);v=n===null?null:Math.round(n*0.1);}else v=num(s[r[1]]);
+      t+='<td class="num">'+(v===null?'<span style="color:#9AA4AE;font-weight:400">-</span>':(r[1]==='drop'?Math.round(v*100)/100:(r[1]==='students'||r[1]==='seat'?v:f1(v)))+r[2])+'</td>';}
+    t+='<td class="base">'+r[3]+'</td></tr>';});
+  $('cmp').innerHTML=t;}
+
+/* area table */
+(function(){var t='<tr><th>학군</th><th>수학 평균</th><th>수학 A</th><th>국어 A</th><th>4년제 진학</th><th>「기타」</th><th>1학년 중단</th></tr>';
+  D.areas.forEach(function(a){t+='<tr><td style="font-weight:700;white-space:nowrap">'+esc(a.name)+'<br><span style="font-weight:400;font-size:13px;color:#5A6673">표본 '+a.n+'개교</span></td><td class="num">'+a.mavg+'점</td><td class="num">'+a.ma+'%</td><td class="num">'+a.ka+'%</td><td class="num">'+a.univ+'%</td><td class="num">'+a.gita+'%</td><td class="num">'+(a.drop===null?'<span style="font-weight:400;color:#5A6673">상위 목록 밖</span>':a.drop.toFixed(2)+'%')+'</td></tr>';});
+  t+='<tr><td style="font-weight:700">비교 기준</td><td class="base">69.5점</td><td class="base">24.5%</td><td class="base">23.4%</td><td class="base">63.5%</td><td class="base">19.5%</td><td class="base">3.16%</td></tr>';
+  $('areatbl').innerHTML=t;})();
+
+/* calendar */
+function today(){var n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate());}
+function dday(iso){var p=iso.split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);var diff=Math.round((d-today())/86400000);return diff;}
+function ddText(n){return n>0?'D-'+n:(n===0?'D-DAY':'지남');}
+var KIND={'확정':'k0','법정 기한':'k1','예정':'k2','매년':'k3','매년 관행':'k3'};
+function drawGrades(){var h='';D.grades.slice().reverse().forEach(function(g){h+='<button type="button" role="tab" aria-selected="'+(g.key===st.grade)+'" data-k="'+g.key+'">'+g.label+'</button>';});$('grades').innerHTML=h;
+  var bs=$('grades').querySelectorAll('button');for(var k=0;k<bs.length;k++){bs[k].onclick=function(){st.grade=this.getAttribute('data-k');save();drawGrades();drawCal();};}}
+function drawCal(){var g=D.grades.filter(function(x){return x.key===st.grade;})[0];
+  var dd='';if(g.deadline){var n=dday(g.deadline);dd='<span class="dday'+(n<0?' past':'')+'">수능 변경 공표 기한 '+ddText(n)+'</span>';}else dd='<span class="dday past">수능 변경 공표 기한 지남</span>';
+  $('gcard').innerHTML='<div class="sub">'+g.label+' 학생은</div><div class="big">'+g.year+' 대입</div>'+dd+
+   '<div class="kv"><div><em>고교 입학</em><b>'+g.hs+'</b></div><div><em>수능 변경 공표 기한</em><b>'+g.deadlineText+'</b></div><div><em>전형 기본사항</em><b>'+g.basic+'</b></div><div><em>대학별 시행계획</em><b>'+g.plan+'</b></div></div>'+
+   '<p class="sub" style="margin-top:12px"><b>지금 할 일</b> '+g.todo+'</p>';
+  var h='';D.timeline.forEach(function(t){var on=t.for.indexOf(g.key)>=0;var d='';if(t.date){var n=dday(t.date);d='<span class="dd">'+ddText(n)+'</span>';}
+    h+='<li class="'+(on?'':'dim')+'"><div class="w">'+t.when+d+'</div><div><div class="x"><span class="tag '+KIND[t.kind]+'">'+t.kind+'</span>'+t.what+'</div>'+(t.mean?'<div class="m">'+t.mean+'</div>':'')+'</div></li>';});
+  $('tl').innerHTML=h;}
+/* memo */
+(function(){var items=['내신 절대평가 전환 여부·적용 학년','수능 서·논술형 도입 여부·적용 학년','수능 과목 체제 (통합형 유지?)','대입 시기 조정 (수시·정시 통합 등)'];
+  var h='';items.forEach(function(x,i){h+='<div class="field"><label for="m'+i+'">'+x+'</label><input id="m'+i+'" type="text" maxlength="80" placeholder="발표 날짜와 우리 아이 학년 적용 여부"></div>';});
+  $('memo').innerHTML=h+'<p class="note">적은 내용은 이 기기 브라우저에만 저장됩니다.</p>';
+  items.forEach(function(x,i){var el=$('m'+i);el.value=(st.memo&&st.memo[i])||'';el.addEventListener('input',function(){st.memo=st.memo||{};st.memo[i]=el.value;save();});});})();
+
+drawSchTabs();loadForm();render();drawGrades();drawCal();
+})();
+</script>
+</body></html>
