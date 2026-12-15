@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<!-- aio-track:start (올인원 자료 페이지 추적 v1 2026-12-08: GA4 G-D3Z0P8VQ6G + 메타 픽셀 + 홈페이지·라이브클래스·예약 링크 꼬리표) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D3Z0P8VQ6G"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+(function(){
+var PIXEL=true;
+var h=location.hostname,seg=location.pathname.split('/').filter(Boolean);
+var SITE=/allinoneedu\.net$/.test(h)?h.split('.')[0]:(/github\.io$/.test(h)&&seg.length?seg[0]:h.split('.')[0]);
+SITE=(SITE||'site').toLowerCase().replace(/[^a-z0-9]+/g,'_');
+var TEACH=/^(areum|decision|goeun|hyuncheol|jasmine|kyunghee|pentakill|saerom|seokhoon|sujung|yongsik|yunju)$/.test(SITE);
+var pp=seg.slice(/github\.io$/.test(h)?1:0).join('_').replace(/\.html?$/,'');
+var PAGE=(pp||'home').toLowerCase().replace(/[^a-z0-9]+/g,'_').slice(0,40);
+var q=new URLSearchParams(location.search),IN='direct';
+try{if(q.get('utm_source')){sessionStorage.setItem('aio_in',q.get('utm_source'));}IN=sessionStorage.getItem('aio_in')||'';}catch(e){IN=q.get('utm_source')||'';}
+if(!IN){try{var rh=document.referrer?new URL(document.referrer).hostname:'';IN=!rh?'direct':(/allinoneedu\.net$/.test(rh)?'internal':'ref_'+rh.replace(/^www\./,'').split('.')[0]);}catch(e){IN='direct';}}
+IN=IN.toLowerCase().replace(/[^a-z0-9]+/g,'_').slice(0,30);
+gtag('js',new Date());gtag('config','G-D3Z0P8VQ6G',{site:SITE,page_key:PAGE});
+if(PIXEL){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2283027713094000');fbq('track','PageView');}
+function camp(u){var x=u.hostname+u.pathname;
+if(/jungsi/.test(x))return 'jungsi3_2027';if(/focus40|care|managed/.test(x))return 'care_2027';if(/decision/.test(x))return 'decision_2027';
+if(/consult/.test(x))return 'consult';if(/whattime/.test(x))return 'consult';if(/liveklass/.test(x))return 'ebook_free';return 'lead_'+SITE;}
+function target(u){var x=u.hostname;return /^(www\.)?allinoneedu\.net$/.test(x)||/liveklass\.com$/.test(x)||/whattime\.co\.kr$/.test(x);}
+function deco(a){try{var u=new URL(a.getAttribute('href'),location.href);if(!/^https?:$/.test(u.protocol)||!target(u))return;
+if(!u.searchParams.get('utm_source')){u.searchParams.set('utm_source',SITE);u.searchParams.set('utm_medium',TEACH?'teacher_page':'lead_page');u.searchParams.set('utm_campaign',camp(u));}
+if(!u.searchParams.get('utm_content'))u.searchParams.set('utm_content',PAGE+'__'+IN);a.href=u.toString();}catch(e){}}
+function all(){var L=document.querySelectorAll('a[href]');for(var i=0;i<L.length;i++)deco(L[i]);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);else all();
+document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closest?ev.target.closest('a[href]'):null;if(!a)return;deco(a);
+try{var u=new URL(a.href,location.href),x=u.hostname+u.pathname,t='other';
+if(/\.pdf$/i.test(u.pathname)||a.hasAttribute('download'))t='pdf';else if(/kakao/.test(u.hostname))t='kakao';
+else if(/whattime|consult/.test(x))t='consult';else if(/jungsi|focus40|care|decision|payment/.test(x)&&/^(www\.)?allinoneedu\.net$/.test(u.hostname))t='program';
+else if(/liveklass/.test(u.hostname))t='liveklass';else if(/^(www\.)?allinoneedu\.net$/.test(u.hostname))t='homepage';else if(/allinoneedu\.net$/.test(u.hostname))t='other_page';
+if(t==='other'&&u.hostname===location.hostname)return;
+gtag('event','cta_click',{cta_type:t,site:SITE,page_key:PAGE,link_domain:u.hostname,link_url:u.origin+u.pathname,link_text:(a.innerText||'').trim().slice(0,60),in_source:IN});
+if(PIXEL&&window.fbq){if(t==='pdf')fbq('track','Lead',{content_name:SITE+'_'+PAGE});else if(t==='kakao')fbq('trackCustom','KakaoChannelAdd',{site:SITE});else if(t==='consult'||t==='program')fbq('trackCustom','ConsultationCTA',{site:SITE,cta:t});}}catch(e){}},true);
+})();
+</script>
+<!-- aio-track:end -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>2028 주력 전형 판정기 | 올인원에듀</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Pretendard,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;background:#F5F3EE;color:#071D2B;font-size:16px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header{background:#071D2B;color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+header img{height:28px;width:auto;display:block}
+header .tag{font-size:13px;color:#C9D6E3;text-align:right}
+.hero{padding:36px 0 8px}
+.kick{font-size:14px;font-weight:700;color:#2B5A91;letter-spacing:.02em}
+h1{font-size:30px;line-height:1.3;font-weight:800;margin:8px 0 12px}
+h2{font-size:22px;line-height:1.35;font-weight:800;margin:0 0 10px}
+h3{font-size:17px;font-weight:800;margin:22px 0 8px}
+p.lead{font-size:16px;color:#33475A}
+.card{background:#fff;border:1px solid #DDD8CE;border-radius:14px;padding:22px 20px;margin:18px 0}
+.choice{display:grid;gap:10px;margin-top:14px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid #CFC9BD;background:#fff;border-radius:12px;padding:16px;font:inherit;color:#071D2B;cursor:pointer}
+.opt b{display:block;font-size:17px}
+.opt span{font-size:14px;color:#4A5B6B}
+.opt.on{border-color:#2B5A91;background:#EAF1F9}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 22px;border-radius:12px;border:0;background:#071D2B;color:#fff;font:inherit;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none}
+.btn.sub{background:#fff;color:#071D2B;border:1.5px solid #071D2B}
+.btn.blue{background:#2B5A91}
+.btn:disabled{background:#B9C2CB;cursor:default}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.row .btn{flex:1 1 160px}
+.prog{display:flex;gap:6px;margin:4px 0 14px}
+.prog i{flex:1;height:6px;border-radius:3px;background:#DDD8CE}
+.prog i.on{background:#2B5A91}
+.step-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.step-h small{font-size:14px;color:#4A5B6B}
+.q{display:flex;gap:12px;align-items:flex-start;border-top:1px solid #ECE7DD;padding:14px 0;cursor:pointer}
+.q:first-of-type{border-top:0}
+.q .bx{flex:0 0 26px;height:26px;border:2px solid #9AA6B2;border-radius:7px;margin-top:1px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;color:#fff}
+.q.on .bx{background:#2B5A91;border-color:#2B5A91}
+.q .tx{font-size:16px}
+.note{font-size:14px;color:#4A5B6B;margin-top:10px}
+.bars{display:grid;gap:12px;margin-top:6px}
+.bar{display:grid;grid-template-columns:64px 1fr 74px;align-items:center;gap:10px;font-size:15px}
+.bar .tr{height:14px;background:#ECE7DD;border-radius:7px;overflow:hidden}
+.bar .tr i{display:block;height:100%;background:#4D86C6;border-radius:7px}
+.bar.main .tr i{background:#071D2B}
+.bar b{font-weight:800}
+.lab{display:inline-block;font-size:13px;font-weight:800;padding:2px 8px;border-radius:6px;margin-left:4px;vertical-align:middle}
+.lab.m{background:#071D2B;color:#fff}.lab.s{background:#DCE7F3;color:#2B5A91}
+.read{border-left:4px solid #2B5A91;padding:4px 0 4px 14px;margin:14px 0}
+.read b{display:block}
+.warn{border-left:4px solid #C62828;padding:4px 0 4px 14px;margin:14px 0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 12px}
+.tab{border:1.5px solid #CFC9BD;background:#fff;border-radius:999px;padding:8px 14px;font:inherit;font-size:15px;font-weight:700;color:#071D2B;cursor:pointer}
+.tab.on{background:#071D2B;color:#fff;border-color:#071D2B}
+.ul{display:grid;gap:8px}
+.u{border:1px solid #E3DED4;border-radius:12px;background:#fff;padding:12px 14px}
+.u summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:baseline}
+.u summary::-webkit-details-marker{display:none}
+.u .nm{font-size:17px;font-weight:800}
+.u .n{font-size:17px;font-weight:800;color:#2B5A91;text-align:right}
+.u .meta{grid-column:1/-1;font-size:14px;color:#4A5B6B}
+.u table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+.u th,.u td{border-top:1px solid #ECE7DD;padding:7px 4px;text-align:left;vertical-align:top}
+.u th{color:#4A5B6B;font-weight:700}
+.u td.r{text-align:right;white-space:nowrap}
+.x{color:#C62828;font-weight:700}
+.pg{font-size:14px;color:#2B5A91;font-weight:700}
+.cta{background:#071D2B;color:#fff;border-radius:14px;padding:22px 20px;margin:22px 0}
+.cta p{color:#D6E0EA;font-size:15px;margin:6px 0 14px}
+.cta .btn{background:#fff;color:#071D2B;width:100%}
+footer{border-top:1px solid #DDD8CE;margin-top:28px;padding:22px 0 40px;font-size:14px;color:#4A5B6B}
+footer p+p{margin-top:6px}
+.hide{display:none}
+@media (min-width:900px){h1{font-size:36px}.hero{padding-top:52px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><img src="img/logo_white.png" alt="올인원에듀"><span class="tag">2027 구독형 설명회<br>얼리버드 회원 전용</span></div></header>
+<main class="wrap">
+  <section class="hero">
+    <div class="kick">예비 고3 · N수 학부모님과 학생</div>
+    <h1>2028 주력 전형 판정기</h1>
+    <p class="lead">스무 개 질문에 답하면 교과·학종·논술·정시 네 갈래 가운데 우리 아이의 주력과 보험 전형을 정리하고, 그 전형을 크게 뽑는 대학을 30개 대학 2028학년도 시행계획에서 골라 보여 드립니다.</p>
+  </section>
+
+  <section id="s0" class="card">
+    <h2>먼저, 누가 준비하나요?</h2>
+    <div class="choice">
+      <button class="opt" data-who="cur"><b>예비 고3 (2028년 2월 졸업 예정)</b><span>지금 고2, 2028학년도 수시·정시를 처음 준비합니다.</span></button>
+      <button class="opt" data-who="nsu"><b>N수 (이미 졸업했거나 졸업 예정인 고3)</b><span>2028학년도에 다시 도전합니다. 졸업생이 지원할 수 없는 전형을 걸러 드립니다.</span></button>
+    </div>
+    <div class="row"><button class="btn" id="go" disabled>질문 시작하기</button></div>
+    <p class="note">답은 이 기기에만 저장되며 어디로도 보내지 않습니다. 약 5분 걸립니다.</p>
+  </section>
+
+  <section id="sq" class="card hide">
+    <div class="step-h"><h2 id="qh"></h2><small id="qn"></small></div>
+    <div class="prog" id="prog"></div>
+    <p class="note" id="qhint" style="margin:0 0 6px">「그렇다」에 해당하는 것만 눌러 주세요. 애매하면 비워 두세요.</p>
+    <div id="qs"></div>
+    <div class="row"><button class="btn sub" id="prev">이전</button><button class="btn" id="next">다음</button></div>
+  </section>
+
+  <section id="sr" class="hide">
+    <div class="card">
+      <div class="kick" id="rk"></div>
+      <h2 id="rh"></h2>
+      <div class="bars" id="bars"></div>
+      <div id="reads"></div>
+      <div class="row"><button class="btn sub" id="redo">답 고치기</button><button class="btn sub" id="reset">처음부터</button></div>
+    </div>
+    <div class="card">
+      <h2>그 전형을 크게 뽑는 대학</h2>
+      <p class="note" style="margin-top:0" id="ulead"></p>
+      <div class="tabs" id="tabs"></div>
+      <div class="ul" id="ul"></div>
+      <p class="note">인원은 각 대학 2028학년도 시행계획 원문의 정원 내외 모집인원(전형별 합계)입니다. 실기·특기 전형은 뺐습니다. 대학을 누르면 전형별로 볼 수 있습니다.</p>
+    </div>
+    <div class="cta">
+      <h2 style="color:#fff">주력 전형은 학생부를 함께 봐야 더 정확합니다</h2>
+      <p>이 판정기는 방향을 잡는 출발점입니다. 실제 학생부와 모의고사 성적표를 놓고 여섯 장을 정하는 과정은 2027 구독형 설명회의 예비 고3 강의와 상담에서 이어집니다.</p>
+      <a class="btn" href="https://allinoneedu.liveklass.com/p/new-38?utm_source=gift_tool&amp;utm_medium=tool&amp;utm_campaign=subscribe_2027&amp;utm_content=g3_tool" target="_blank" rel="noopener">2027 구독형 설명회 보기</a>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">
+  <p>숫자와 전형 정보는 각 대학이 공개한 2028학년도 대학입학전형 시행계획 기준이며, 모집요강 발표 때 바뀔 수 있습니다. 판정 결과는 합격 가능성을 뜻하지 않습니다.</p>
+  <p>이 프로그램은 2027 구독형 설명회 얼리버드 회원님만을 위해 만들었습니다. 링크를 다른 분께 넘기지 말아 주세요.</p>
+  <p>문의 올인원에듀 대표전화 070-7666-9507</p>
+</div></footer>
+<script>
+var U=[{"u":"가톨릭대","p":72,"s":[{"t":"교과","r":0,"nm":"학생부교과(지역균형전형)","n":231,"min":1,"g":"X","rec":1},{"t":"종합","r":0,"nm":"학생부종합(잠재능력우수자서류전형)","n":256,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(잠재능력우수자면접전형)","n":283,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(가톨릭지도자추천전형)","n":51,"min":0,"g":"O","rec":1},{"t":"종합","r":0,"nm":"학생부종합(학교장추천전형)","n":69,"min":1,"g":"O","rec":1},{"t":"논술","r":0,"nm":"논술전형","n":176,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"수능(일반전형Ⅰ)","n":218,"hb":0,"g":"O"},{"k":"나","nm":"수능(일반전형Ⅰ)","n":126,"hb":0,"g":"O"},{"k":"다","nm":"수능(일반전형Ⅰ)","n":100,"hb":0,"g":"O"},{"k":"가","nm":"수능(일반전형Ⅱ)","n":57,"hb":0,"g":"O"},{"k":"나","nm":"수능(일반전형Ⅱ)","n":37,"hb":0,"g":"O"},{"k":"다","nm":"수능(일반전형Ⅱ)","n":46,"hb":0,"g":"O"},{"k":"가","nm":"수능(일반전형Ⅲ) 의예과","n":35,"hb":0,"g":"O"},{"k":"가","nm":"수능(성신특별전형) 신학과","n":5,"hb":0,"g":"O"},{"k":"가","nm":"실기(일반전형) 음악과","n":10,"hb":0,"g":"O"}],"tot":2045},{"u":"건국대","p":50,"s":[{"t":"교과","r":0,"nm":"학생부교과(KU지역균형)","n":348,"min":1,"g":"O","rec":1},{"t":"종합","r":0,"nm":"학생부종합(KU자기추천)","n":910,"min":0,"g":"O","rec":0},{"t":"논술","r":0,"nm":"논술(KU논술)","n":327,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"수능(KU일반)","n":499,"hb":0,"g":"O"},{"k":"나","nm":"수능(KU일반)","n":335,"hb":0,"g":"O"},{"k":"다","nm":"수능(KU일반) - 단과대학 자유전공학부","n":226,"hb":1,"g":"O"},{"k":"가·나·다","nm":"수능(실기) [실기·특기 합침]","n":247,"hb":0,"g":"O"}],"tot":3410},{"u":"경북대","p":82,"s":[{"t":"교과","r":0,"nm":"학생부교과 교과우수자전형","n":1395,"min":1,"g":"O","rec":0},{"t":"교과","r":1,"nm":"학생부교과 지역인재전형","n":597,"min":1,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합 일반학생전형","n":911,"min":1,"g":"O","rec":0},{"t":"종합","r":1,"nm":"학생부종합 지역인재전형","n":360,"min":0,"g":"O","rec":0},{"t":"종합","r":1,"nm":"학생부종합 지역의사선발전형","n":33,"min":1,"g":"?","rec":0},{"t":"종합","r":1,"nm":"학생부종합 지역인재 학교장추천전형(치의예과)","n":3,"min":1,"g":"O","rec":1},{"t":"종합","r":0,"nm":"학생부종합 AI특별전형(컴퓨터학부 인공지능컴퓨팅전공)","n":7,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합 영농창업인재전형","n":17,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합 모바일과학인재전형(전자공학부 모바일공학전공, 정원외 계약학과)","n":5,"min":1,"g":"O","rec":0},{"t":"논술","r":0,"nm":"논술(AAT)전형","n":551,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"수능전형(일반학생·지역인재·지역의사선발)","n":535,"hb":1,"g":"O"},{"k":"나","nm":"수능전형(일반학생)","n":499,"hb":1,"g":"O"}],"tot":5586},{"u":"경희대","p":42,"s":[{"t":"교과","r":0,"nm":"학생부교과(지역균형전형)","n":580,"min":1,"g":"X","rec":1},{"t":"종합","r":0,"nm":"학생부종합(네오르네상스전형)(면접형)","n":754,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(네오르네상스전형)(서류형)","n":345,"min":1,"g":"O","rec":0},{"t":"논술","r":0,"nm":"논술(논술우수자전형)","n":469,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"수능위주[일반전형(수능·학생부형)]","n":854,"hb":1,"g":"O"},{"k":"가","nm":"수능위주[일반전형(수능형)]","n":340,"hb":0,"g":"O"},{"k":"나","nm":"수능위주[일반전형(수능·학생부형)]","n":494,"hb":1,"g":"O"},{"k":"나","nm":"수능위주[일반전형(수능형)]","n":271,"hb":0,"g":"O"},{"k":"가·나","nm":"실기/실적위주(실기위주전형)","n":183,"hb":0,"g":"O"}],"tot":4871},{"u":"고려대","p":32,"s":[{"t":"교과","r":0,"nm":"학생부교과(학교추천전형)","n":672,"min":1,"g":"X","rec":1},{"t":"종합","r":0,"nm":"학생부종합(학업우수전형)","n":823,"min":1,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(계열적합전형)","n":556,"min":0,"g":"O","rec":0},{"t":"논술","r":0,"nm":"논술(논술전형)","n":367,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"수능(일반전형)","n":1128,"hb":0,"g":"O"},{"k":"가","nm":"수능(교과우수전형)","n":489,"hb":1,"g":"X"}],"tot":4588},{"u":"광운대","p":64,"s":[{"t":"종합","r":0,"nm":"광운참빛인재전형Ⅰ-면접형","n":250,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"광운참빛인재전형Ⅱ-서류형","n":208,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"소프트웨어우수인재전형","n":72,"min":0,"g":"O","rec":0},{"t":"교과","r":0,"nm":"지역균형전형","n":191,"min":1,"g":"?","rec":1},{"t":"논술","r":0,"nm":"논술우수자전형","n":181,"min":0,"g":"O","rec":0}],"j":[{"k":"가","nm":"일반학생전형","n":272,"hb":0,"g":"O"},{"k":"나","nm":"일반학생전형","n":151,"hb":0,"g":"O"},{"k":"다","nm":"일반학생전형","n":263,"hb":0,"g":"O"},{"k":"다","nm":"일반학생전형-스포츠융합과학과","n":21,"hb":1,"g":"O"}],"tot":1684},{"u":"국민대","p":58,"s":[{"t":"교과","r":0,"nm":"교과우수자(학교장추천)Ⅰ","n":550,"min":1,"g":"X","rec":1},{"t":"교과","r":0,"nm":"교과우수자(학교장추천)Ⅱ","n":70,"min":1,"g":"?","rec":1},{"t":"종합","r":0,"nm":"국민프런티어전형","n":723,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"국제인재전형","n":29,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"알고리즘우수자전형","n":10,"min":0,"g":"O","rec":0},{"t":"논술","r":0,"nm":"논술전형","n":237,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"일반전형(인문계 10, 자유전공(A,B) 210)","n":220,"hb":0,"g":"O"},{"k":"나","nm":"일반전형(인문계 27, 미래융합전공(A,B,C) 348)","n":375,"hb":0,"g":"O"},{"k":"다","nm":"일반전형(인문계 82, 자연계 86)","n":168,"hb":0,"g":"O"},{"k":"가·나·다","nm":"일반전형 예·체능계(조형대학, 미술학부, 음악학부, 공연예술학부, 체육대학)","n":332,"hb":1,"g":"O"}],"tot":2971},{"u":"단국대","p":66,"s":[{"t":"종합","r":0,"nm":"DKU인재(서류형)","n":232,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"DKU인재(면접형)","n":203,"min":1,"g":"O","rec":0},{"t":"종합","r":0,"nm":"SW인재","n":34,"min":0,"g":"O","rec":0},{"t":"교과","r":0,"nm":"지역균형선발","n":265,"min":1,"g":"O","rec":1},{"t":"논술","r":0,"nm":"논술우수자","n":300,"min":0,"g":"O","rec":0}],"j":[{"k":"가","nm":"수능위주 일반학생","n":207,"hb":1,"g":"O"},{"k":"나","nm":"수능위주 일반학생","n":280,"hb":1,"g":"O"},{"k":"다","nm":"수능위주 일반학생","n":266,"hb":1,"g":"O"},{"k":"다","nm":"수능위주 일반학생 - 체육교육과","n":30,"hb":1,"g":"O"},{"k":"가·나·다","nm":"실기/실적위주 일반학생 (가 8: 연극·뮤지컬 연기 / 나 19: 피아노·성악 / 다 40: 도예·디자인)","n":67,"hb":1,"g":"O"}],"tot":2293},{"u":"동국대","p":52,"s":[{"t":"종합","r":0,"nm":"학생부종합(Do Dream)","n":894,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(불교추천인재)","n":108,"min":0,"g":"O","rec":1},{"t":"교과","r":0,"nm":"학생부교과(학교장추천인재)","n":470,"min":0,"g":"O","rec":1},{"t":"논술","r":0,"nm":"논술","n":291,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"수능(일반)","n":332,"hb":1,"g":"O"},{"k":"나","nm":"수능(일반)","n":327,"hb":1,"g":"O"},{"k":"다","nm":"수능(일반)","n":196,"hb":1,"g":"O"}],"tot":3298},{"u":"부산대","p":80,"s":[{"t":"교과","r":0,"nm":"학생부교과(교과우수전형)","n":1062,"min":1,"g":"O","rec":0},{"t":"교과","r":1,"nm":"학생부교과(교과지역전형)","n":447,"min":1,"g":"O","rec":0},{"t":"교과","r":0,"nm":"학생부교과(탐구전형)","n":308,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(서류전형)","n":463,"min":1,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(면접전형)","n":569,"min":0,"g":"O","rec":0},{"t":"종합","r":1,"nm":"학생부종합(면접지역전형)","n":131,"min":0,"g":"O","rec":0},{"t":"종합","r":1,"nm":"학생부종합(지역의사선발전형)","n":38,"min":1,"g":"?","rec":0}],"j":[{"k":"가","nm":"수능(수능우수전형)","n":729,"hb":1,"g":"O"},{"k":"나","nm":"수능(수능우수전형)","n":614,"hb":1,"g":"O"},{"k":"다","nm":"수능(수능우수전형)","n":39,"hb":1,"g":"O"},{"k":"가","nm":"수능(수능지역전형)","n":25,"hb":1,"g":"O"},{"k":"나","nm":"수능(수능지역전형)","n":34,"hb":1,"g":"O"}],"tot":5097},{"u":"서강대","p":34,"s":[{"t":"교과","r":0,"nm":"학생부교과(지역균형)","n":180,"min":1,"g":"X","rec":1},{"t":"종합","r":0,"nm":"학생부종합(일반Ⅰ)","n":497,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(일반Ⅱ)","n":74,"min":1,"g":"O","rec":0},{"t":"논술","r":0,"nm":"논술(일반)","n":170,"min":1,"g":"O","rec":0}],"j":[{"k":"나","nm":"수능(일반-나군)","n":439,"hb":0,"g":"O"},{"k":"다","nm":"수능(일반-다군)","n":95,"hb":0,"g":"O"},{"k":"나","nm":"수능(지역균형)","n":90,"hb":1,"g":"X"}],"tot":1664},{"u":"서울대","p":28,"s":[{"t":"종합","r":0,"nm":"지역균형전형","n":728,"min":0,"g":"X","rec":1},{"t":"종합","r":0,"nm":"일반전형","n":1585,"min":0,"g":"O","rec":0}],"j":[{"k":"나","nm":"일반전형","n":1107,"hb":1,"g":"O"}],"tot":3603},{"u":"서울시립대","p":46,"s":[{"t":"교과","r":0,"nm":"고교추천전형","n":346,"min":1,"g":"X","rec":1},{"t":"종합","r":0,"nm":"학생부종합전형","n":424,"min":0,"g":"O","rec":0},{"t":"논술","r":0,"nm":"논술전형","n":86,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"수능위주 일반전형(인문·자연계열)","n":131,"hb":1,"g":"O"},{"k":"나","nm":"수능위주 일반전형(인문·자연계열)","n":513,"hb":1,"g":"O"},{"k":"나","nm":"수능위주 일반전형(스포츠과학과)","n":30,"hb":1,"g":"O"},{"k":"가·나","nm":"실기/실적위주 일반전형(음악·디자인·조각)","n":57,"hb":1,"g":"O"}],"tot":1802},{"u":"서울여대","p":76,"s":[{"t":"종합","r":0,"nm":"학생부종합(바롬인재서류전형)","n":182,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(바롬인재면접전형)","n":202,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(AI융합인재전형)","n":34,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(기독교지도자전형)","n":23,"min":0,"g":"O","rec":0},{"t":"교과","r":0,"nm":"학생부교과(교과우수자전형)","n":183,"min":1,"g":"X","rec":1},{"t":"논술","r":0,"nm":"논술(논술우수자전형)","n":120,"min":0,"g":"O","rec":0}],"j":[{"k":"가","nm":"수능(일반학생전형)","n":248,"hb":0,"g":"O"},{"k":"나","nm":"수능(일반학생전형)","n":151,"hb":0,"g":"O"},{"k":"다","nm":"수능(일반학생전형)","n":257,"hb":0,"g":"O"},{"k":"가·나","nm":"수능(일반학생전형) 예체능 실기 병행","n":73,"hb":0,"g":"O"}],"tot":1803},{"u":"성균관대","p":36,"s":[{"t":"종합","r":0,"nm":"학생부종합(서류형) 융합인재","n":325,"min":1,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(서류형) 탐구인재","n":568,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(면접형) 성균인재","n":218,"min":0,"g":"O","rec":0},{"t":"종합","r":1,"nm":"학생부종합(면접형) 성균인재-지역인재","n":4,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(면접형) 과학인재","n":155,"min":0,"g":"O","rec":0},{"t":"교과","r":0,"nm":"학생부교과 추천인재","n":415,"min":1,"g":"X","rec":1},{"t":"논술","r":0,"nm":"논술위주 언어형","n":156,"min":1,"g":"O","rec":0},{"t":"논술","r":0,"nm":"논술위주 수리형","n":220,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"일반전형(수능위주) 일반형","n":536,"hb":0,"g":"O"},{"k":"나","nm":"일반전형(수능위주) 일반형","n":584,"hb":0,"g":"O"},{"k":"다","nm":"일반전형(수능위주) 일반형","n":187,"hb":0,"g":"O"},{"k":"가","nm":"일반전형(수능위주) 특화형","n":60,"hb":0,"g":"O"},{"k":"나","nm":"일반전형(수능위주) 특화형","n":90,"hb":0,"g":"O"},{"k":"다","nm":"학생부종합(서류형) 융합인재","n":40,"hb":1,"g":"O"}],"tot":3533},{"u":"성신여대","p":74,"s":[{"t":"종합","r":0,"nm":"학생부종합(자기주도인재전형)","n":535,"min":0,"g":"O","rec":0},{"t":"교과","r":0,"nm":"학생부교과(지역균형 I 전형)","n":282,"min":1,"g":"X","rec":1},{"t":"교과","r":0,"nm":"학생부교과(지역균형 II 전형)","n":30,"min":1,"g":"?","rec":1},{"t":"논술","r":0,"nm":"논술(논술우수자전형)","n":158,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"수능(일반학생전형)","n":307,"hb":0,"g":"O"},{"k":"나","nm":"수능(일반학생전형)","n":232,"hb":0,"g":"O"},{"k":"가·나·다","nm":"수능(일반학생전형) 예체능 실기 병행","n":182,"hb":0,"g":"O"}],"tot":2064},{"u":"세종대","p":62,"s":[{"t":"교과","r":0,"nm":"지역균형 전형","n":388,"min":1,"g":"O","rec":1},{"t":"종합","r":0,"nm":"세종인재 전형(면접형)","n":385,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"세종인재 전형(서류형)","n":252,"min":0,"g":"O","rec":0},{"t":"논술","r":0,"nm":"논술우수자 전형","n":344,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"일반학생 전형(수능형) - 경상호텔관광계열 64, IT계열 55","n":119,"hb":0,"g":"O"},{"k":"가","nm":"일반학생 전형(융합형)","n":191,"hb":1,"g":"O"},{"k":"나","nm":"일반학생 전형(수능형) - 인문사회계열 53, 자연생명계열 57, 공과계열 90","n":200,"hb":0,"g":"O"},{"k":"나","nm":"일반학생 전형(융합형)","n":127,"hb":1,"g":"O"},{"k":"나","nm":"일반학생 전형(융합형) - 체육학과","n":24,"hb":1,"g":"O"},{"k":"나","nm":"실기우수자 전형(회화과 34, 패션디자인학과 36)","n":70,"hb":1,"g":"O"},{"k":"다","nm":"일반학생 전형(수능형) - 자유전공학부 40, 창의소프트학부 20, 첨단융합계열 99","n":159,"hb":0,"g":"O"},{"k":"다","nm":"일반학생 전형(융합형) - 경영학부 18, 콘텐츠소프트웨어학과 22","n":40,"hb":1,"g":"O"}],"tot":2579},{"u":"숙명여대","p":56,"s":[{"t":"종합","r":0,"nm":"학생부종합(숙명인재(면접형))","n":361,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(소프트웨어인재)","n":35,"min":0,"g":"O","rec":0},{"t":"교과","r":0,"nm":"학생부교과(지역균형선발)","n":314,"min":1,"g":"X","rec":1},{"t":"논술","r":0,"nm":"논술(논술우수자)","n":214,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"수능(일반학생)","n":573,"hb":1,"g":"O"},{"k":"나","nm":"수능(일반학생)","n":313,"hb":1,"g":"O"},{"k":"다","nm":"수능(일반학생)","n":68,"hb":1,"g":"O"},{"k":"가·나","nm":"실기/실적(일반학생) [실기·특기 합침]","n":84,"hb":1,"g":"?"}],"tot":2152},{"u":"숭실대","p":60,"s":[{"t":"종합","r":0,"nm":"SSU미래인재전형(면접형)","n":538,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"SSU미래인재전형(서류형)","n":166,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"AI우수자전형","n":17,"min":0,"g":"O","rec":0},{"t":"교과","r":0,"nm":"교과우수자전형(학교장 추천)","n":462,"min":1,"g":"?","rec":1},{"t":"논술","r":0,"nm":"논술우수자전형","n":240,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"수능(일반전형)","n":420,"hb":0,"g":"O"},{"k":"나","nm":"수능(일반전형)","n":321,"hb":0,"g":"O"},{"k":"다","nm":"수능(일반전형)","n":425,"hb":0,"g":"O"},{"k":"다","nm":"실기/실적(일반전형) - 문예창작전공 20, 스포츠학부 36","n":56,"hb":0,"g":"O"}],"tot":2806},{"u":"아주대","p":68,"s":[{"t":"교과","r":0,"nm":"학생부교과(고교추천전형)","n":279,"min":1,"g":"X","rec":1},{"t":"종합","r":0,"nm":"학생부종합(ACE전형 면접형)","n":563,"min":1,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(ACE전형 서류형)","n":201,"min":1,"g":"O","rec":0},{"t":"종합","r":1,"nm":"학생부종합(지역의사선발전형)","n":7,"min":1,"g":"?","rec":0},{"t":"논술","r":0,"nm":"논술(논술우수자전형)","n":224,"min":1,"g":"O","rec":0}],"j":[{"k":"나","nm":"수능(일반전형1)","n":10,"hb":0,"g":"O"},{"k":"나","nm":"수능(일반전형2)","n":146,"hb":0,"g":"O"},{"k":"나","nm":"수능(지역의사선발전형)","n":null,"hb":0,"g":"?"},{"k":"다","nm":"수능(일반전형3)","n":467,"hb":0,"g":"O"},{"k":"다","nm":"수능(일반전형4)(교차)","n":8,"hb":0,"g":"O"}],"tot":2217},{"u":"연세대","p":30,"s":[{"t":"교과","r":0,"nm":"학생부교과 추천형","n":539,"min":1,"g":"X","rec":1},{"t":"종합","r":0,"nm":"학생부종합 종합인재형","n":981,"min":1,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합 탐구인재형","n":375,"min":0,"g":"?","rec":0},{"t":"논술","r":0,"nm":"논술전형","n":318,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"일반전형(일반계열)","n":962,"hb":1,"g":"O"},{"k":"가·나","nm":"일반전형(체능계열 가군 51 / 예능계열 나군 120)","n":171,"hb":0,"g":"O"}],"tot":3604},{"u":"이화여대","p":48,"s":[{"t":"교과","r":0,"nm":"학생부교과(고교추천)","n":377,"min":1,"g":"X","rec":1},{"t":"종합","r":0,"nm":"학생부종합(미래인재-서류형)","n":931,"min":1,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(미래인재-면접형)","n":181,"min":0,"g":"O","rec":0},{"t":"논술","r":0,"nm":"논술(논술전형)","n":296,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"수능(수능전형)","n":55,"hb":0,"g":"O"},{"k":"나","nm":"수능(수능전형)","n":293,"hb":0,"g":"O"},{"k":"다","nm":"수능(수능전형)","n":117,"hb":0,"g":"O"},{"k":"가","nm":"수능(수능-학생부전형)","n":30,"hb":1,"g":"O"},{"k":"나","nm":"수능(수능-학생부전형)","n":328,"hb":1,"g":"O"},{"k":"가·나","nm":"수능(예체능실기) + 실기/실적(예체능실기) [실기·특기 합침]","n":368,"hb":0,"g":"O"}],"tot":3276},{"u":"인하대","p":70,"s":[{"t":"종합","r":0,"nm":"학생부종합(인하미래인재(면접형))","n":740,"min":1,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(인하미래인재(서류형))","n":447,"min":0,"g":"O","rec":0},{"t":"종합","r":1,"nm":"학생부종합(지역의사선발)","n":7,"min":1,"g":"O","rec":0},{"t":"교과","r":0,"nm":"학생부교과(지역균형)","n":485,"min":1,"g":"O","rec":1},{"t":"논술","r":0,"nm":"논술(논술우수자)","n":449,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"수능(일반)","n":412,"hb":0,"g":"O"},{"k":"나","nm":"수능(일반)","n":507,"hb":0,"g":"O"},{"k":"다","nm":"수능(일반)","n":195,"hb":0,"g":"O"},{"k":"나","nm":"수능(지역의사선발)","n":null,"hb":0,"g":"?"},{"k":"나·다","nm":"예체능 수능(실기 포함) 및 실기/실적","n":96,"hb":0,"g":"?"}],"tot":3960},{"u":"전남대","p":85,"s":[{"t":"교과","r":0,"nm":"학생부교과(일반)","n":1274,"min":1,"g":"O","rec":0},{"t":"교과","r":1,"nm":"학생부교과(지역인재)","n":846,"min":1,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(고교생활우수자Ⅰ)","n":1037,"min":1,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(고교생활우수자Ⅱ)","n":172,"min":0,"g":"O","rec":0},{"t":"종합","r":1,"nm":"학생부종합(지역의사-권역)","n":26,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"수능(일반)","n":440,"hb":0,"g":"O"},{"k":"나","nm":"수능(일반)","n":284,"hb":0,"g":"O"},{"k":"다","nm":"수능(일반)","n":21,"hb":0,"g":"O"},{"k":"가","nm":"수능(지역인재)","n":28,"hb":0,"g":"O"},{"k":"나","nm":"수능(지역인재)","n":9,"hb":0,"g":"O"},{"k":"가","nm":"수능(지역의사-광역)","n":12,"hb":0,"g":"?"},{"k":"나","nm":"실기/실적(예능실기)","n":9,"hb":0,"g":"O"}],"tot":4503},{"u":"중앙대","p":40,"s":[{"t":"교과","r":0,"nm":"학생부교과(지역균형)","n":505,"min":1,"g":"X","rec":1},{"t":"종합","r":0,"nm":"학생부종합(탐구하는 학종(Core))","n":499,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(모두의 학종(All))","n":384,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(최저 있는 학종(Up))","n":114,"min":1,"g":"O","rec":0},{"t":"논술","r":0,"nm":"논술(모두의 논술)","n":395,"min":1,"g":"O","rec":0},{"t":"논술","r":0,"nm":"논술(재학생 논술)","n":87,"min":0,"g":"X","rec":0}],"j":[{"k":"가·나·다","nm":"수능(수능89)","n":1459,"hb":1,"g":"O"},{"k":"가·나·다","nm":"수능(수능67)","n":251,"hb":1,"g":"O"},{"k":"가·나·다","nm":"수능(실기) + 실기/실적(실기)","n":232,"hb":0,"g":"O"}],"tot":4449},{"u":"충남대","p":87,"s":[{"t":"교과","r":0,"nm":"학생부교과 일반","n":1189,"min":1,"g":"O","rec":0},{"t":"교과","r":1,"nm":"학생부교과 지역인재","n":761,"min":1,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합Ⅰ 면접","n":418,"min":1,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합Ⅰ 서류","n":258,"min":1,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합Ⅱ 소프트웨어인재·영농창업인재","n":16,"min":0,"g":"O","rec":0},{"t":"종합","r":1,"nm":"학생부종합Ⅱ 지역인재(의예과)","n":15,"min":1,"g":"O","rec":0},{"t":"종합","r":1,"nm":"학생부종합Ⅱ 지역의사선발","n":33,"min":1,"g":"?","rec":0},{"t":"종합","r":0,"nm":"학생부종합Ⅱ 국가안보융합인재(국토 30 + 해양 40)","n":70,"min":0,"g":"O","rec":0}],"j":[{"k":"가","nm":"수능 일반","n":323,"hb":1,"g":"O"},{"k":"가","nm":"수능 지역인재","n":38,"hb":1,"g":"O"},{"k":"나","nm":"수능 일반","n":391,"hb":1,"g":"O"},{"k":"나","nm":"실기 일반(조소과, 회화과/디자인창의학과 등)","n":25,"hb":1,"g":"O"}],"tot":4170},{"u":"한국외대","p":44,"s":[{"t":"교과","r":0,"nm":"학생부교과(학교장추천전형)","n":375,"min":1,"g":"X","rec":1},{"t":"종합","r":0,"nm":"학생부종합(면접형)","n":601,"min":0,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(서류형)","n":464,"min":1,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(SW인재)","n":34,"min":0,"g":"O","rec":0},{"t":"논술","r":0,"nm":"논술(논술전형)","n":449,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"수능(일반전형)","n":513,"hb":0,"g":"O"},{"k":"나","nm":"수능(일반전형)","n":486,"hb":0,"g":"O"},{"k":"다","nm":"수능(일반전형)","n":368,"hb":0,"g":"O"}],"tot":3479},{"u":"한양대","p":38,"s":[{"t":"교과","r":0,"nm":"학생부교과(추천형)","n":506,"min":1,"g":"X","rec":1},{"t":"종합","r":0,"nm":"학생부종합(학업형)","n":811,"min":1,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(면접형)","n":266,"min":0,"g":"O","rec":0},{"t":"논술","r":0,"nm":"논술","n":289,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"수능 일반전형(자연·인문·상경)","n":324,"hb":1,"g":"O"},{"k":"나","nm":"수능 일반전형(자연·인문·상경)","n":359,"hb":1,"g":"O"},{"k":"다","nm":"수능 일반전형(컴퓨터소프트웨어학부, 파이낸스경영학과, 한양인터칼리지학부)","n":120,"hb":1,"g":"O"},{"k":"가·나","nm":"예체능(연극영화·스포츠산업과학부) 및 실기/실적(음악대학)","n":136,"hb":1,"g":"O"}],"tot":3009},{"u":"한양대ERICA","p":78,"s":[{"t":"교과","r":0,"nm":"학생부교과(지역균형선발)","n":380,"min":1,"g":"X","rec":1},{"t":"종합","r":0,"nm":"학생부종합(서류형)","n":428,"min":1,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(면접형)","n":102,"min":0,"g":"O","rec":0},{"t":"논술","r":0,"nm":"논술","n":203,"min":1,"g":"O","rec":0}],"j":[{"k":"가","nm":"일반","n":410,"hb":0,"g":"O"},{"k":"나","nm":"일반","n":211,"hb":0,"g":"O"},{"k":"다","nm":"일반(LIONS자율전공학부 전계열)","n":94,"hb":0,"g":"O"},{"k":"가/나/다","nm":"실기(스포츠과학부 가군 · 실용음악 나군 · 디자인대학 다군)","n":104,"hb":0,"g":"O"}],"tot":2130},{"u":"홍익대","p":54,"s":[{"t":"교과","r":0,"nm":"학생부교과(학교장추천자)","n":420,"min":1,"g":"X","rec":1},{"t":"종합","r":0,"nm":"학생부종합(학교생활우수자-서류형)","n":434,"min":1,"g":"O","rec":0},{"t":"종합","r":0,"nm":"학생부종합(학교생활우수자-면접형)","n":23,"min":0,"g":"O","rec":0},{"t":"논술","r":0,"nm":"논술","n":384,"min":1,"g":"O","rec":0}],"j":[{"k":"다","nm":"수능우수자(인문계열·자연계열·캠퍼스자율전공)","n":668,"hb":1,"g":"O"},{"k":"나","nm":"수능우수자(미술계열)","n":78,"hb":1,"g":"O"},{"k":"나","nm":"공연예술우수자 [실기·특기 합침]","n":2,"hb":0,"g":"?"}],"tot":2375}];
+var Q={"교과": ["1·2학년 주요 과목 내신이 학교에서 상위권이고, 학기마다 크게 흔들리지 않았다", "학교장 추천을 받을 수 있는 위치다 (학교 추천 기준을 확인했다)", "모의고사로 「2개 영역 합 5~6」 정도 최저를 지금도 맞춘 적이 있다", "3학년 1학기 내신을 지금 수준 이상으로 지킬 자신이 있다", "학교·학과 이름보다 「합격 가능성」을 먼저 보는 편이다"], "종합": ["희망 계열이 정해져 있고, 그 계열의 대학 권장 과목을 이수했다", "세특에 과목 수업에서 시작한 탐구가 2개 이상 이어져 있다", "내신이 아주 높진 않지만 학년이 올라갈수록 좋아졌다", "자기 활동을 말로 설명하는 데 자신이 있다 (면접형 가능)", "최저 없는 전형이 마음 편하다"], "논술": ["모의고사 성적이 내신 위치보다 확실히 좋다", "수학(자연) 또는 긴 글 읽기·쓰기(인문)가 강하다", "「3개 영역 합 7」 정도 최저를 맞출 수 있다", "내신이 원하는 대학 교과·학종 선에 못 미친다", "주말 대학별 고사 일정을 감당할 수 있다"], "정시": ["모의고사 백분위가 내신으로 갈 수 있는 대학보다 높은 대학을 가리킨다", "국어·수학 중 한 과목 이상이 꾸준히 2등급 이내다", "통합사회·통합과학을 둘 다 준비할 시간이 있다", "재수 가능성까지 열어 둔 집이다", "학교 시험보다 큰 시험에서 실력이 더 나온다"]};
+var KEYS=['교과','종합','논술','정시'];
+var NAME={'교과':'학생부교과','종합':'학생부종합(학종)','논술':'논술','정시':'정시'};
+var BOOK={'교과':12,'종합':16,'논술':22,'정시':24};
+var S={who:null,a:{},step:0};
+function load(){try{var v=JSON.parse(localStorage.getItem('aio_g3_tool')||'null');if(v&&v.a)S=v;}catch(e){}}
+function save(){try{localStorage.setItem('aio_g3_tool',JSON.stringify(S));}catch(e){}}
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function fmt(n){return Number(n).toLocaleString('ko-KR');}
+function show(id){['s0','sq','sr'].forEach(function(x){$(x).classList.toggle('hide',x!==id);});window.scrollTo(0,0);}
+function pickWho(w){S.who=w;save();document.querySelectorAll('.opt').forEach(function(b){b.classList.toggle('on',b.dataset.who===w);});$('go').disabled=false;}
+document.querySelectorAll('.opt').forEach(function(b){b.onclick=function(){pickWho(b.dataset.who);};});
+$('go').onclick=function(){S.step=0;save();renderQ();show('sq');};
+function renderQ(){
+  var k=KEYS[S.step];$('qh').textContent=(S.step+1)+'. '+NAME[k]+' 점검';$('qn').textContent=(S.step+1)+' / 4';
+  $('prog').innerHTML=KEYS.map(function(_,i){return '<i class="'+(i<=S.step?'on':'')+'"></i>';}).join('');
+  var a=S.a[k]||[];
+  $('qs').innerHTML=Q[k].map(function(t,i){return '<div class="q'+(a[i]?' on':'')+'" data-i="'+i+'" role="checkbox" aria-checked="'+(a[i]?'true':'false')+'" tabindex="0"><span class="bx">'+(a[i]?'V':'')+'</span><span class="tx">'+esc(t)+'</span></div>';}).join('')
+   +(k==='교과'?'<p class="note">5등급제 내신 평균이 대략 어느 위치인지는 『2028 첫 입시 전형 지도』 PDF 91쪽 참고표에서 볼 수 있습니다.</p>':'')
+   +(k==='정시'&&S.who==='nsu'?'<p class="note">N수는 2028학년도 수능 과목 체계가 바뀝니다. 『2028 첫 입시 전형 지도』 부록 A(PDF 93~94쪽)를 함께 보세요.</p>':'');
+  document.querySelectorAll('#qs .q').forEach(function(el){var f=function(){var i=+el.dataset.i;var arr=S.a[k]||[0,0,0,0,0];arr[i]=arr[i]?0:1;S.a[k]=arr;save();renderQ();};el.onclick=f;el.onkeydown=function(e){if(e.key===' '||e.key==='Enter'){e.preventDefault();f();}};});
+  $('prev').textContent=S.step===0?'처음으로':'이전';$('next').textContent=S.step===3?'결과 보기':'다음';
+}
+$('prev').onclick=function(){if(S.step===0){show('s0');return;}S.step--;save();renderQ();window.scrollTo(0,0);};
+$('next').onclick=function(){if(S.step<3){S.step++;save();renderQ();window.scrollTo(0,0);}else{renderR();show('sr');}};
+$('redo').onclick=function(){S.step=0;S.done=0;save();renderQ();show('sq');};
+$('reset').onclick=function(){S={who:null,a:{},step:0};save();document.querySelectorAll('.opt').forEach(function(b){b.classList.remove('on');});$('go').disabled=true;show('s0');};
+function score(k){return (S.a[k]||[]).reduce(function(s,v){return s+(v?1:0);},0);}
+var CUR=null;
+function renderR(){
+  S.done=1;save();
+  var sc=KEYS.map(function(k){return {k:k,v:score(k)};});
+  var sorted=sc.slice().sort(function(a,b){return b.v-a.v||KEYS.indexOf(a.k)-KEYS.indexOf(b.k);});
+  var top=sorted[0].v, allLow=sorted.every(function(x){return x.v<=2;});
+  var mains=sorted.filter(function(x){return x.v===top&&top>0;}).map(function(x){return x.k;});
+  var subs=[];if(mains.length===1){var sv=sorted[1].v;if(sv>0)subs=sorted.filter(function(x){return x.v===sv;}).map(function(x){return x.k;});}
+  $('rk').textContent=S.who==='nsu'?'N수 · 2028학년도 재도전':'예비 고3 · 2028학년도';
+  if(allLow){$('rh').textContent='아직 방향을 정하기 전 단계입니다';}
+  else if(mains.length>1){$('rh').textContent='주력 후보: '+mains.map(function(k){return NAME[k];}).join(', ');}
+  else{$('rh').textContent='주력 '+NAME[mains[0]]+(subs.length?' · 보험 '+subs.map(function(k){return NAME[k];}).join(', '):'');}
+  $('bars').innerHTML=sc.map(function(x){var isM=mains.indexOf(x.k)>=0&&!allLow,isS=subs.indexOf(x.k)>=0&&!allLow;return '<div class="bar'+(isM?' main':'')+'"><span>'+x.k+'</span><span class="tr"><i style="width:'+(x.v*20)+'%"></i></span><span><b>'+x.v+'</b> / 5'+(isM?'<span class="lab m">주력</span>':isS?'<span class="lab s">보험</span>':'')+'</span></div>';}).join('');
+  var R=[];
+  if(allLow){R.push(['네 갈래가 모두 2점 이하','방향을 정하기 전 단계입니다. 판정표(자료 PDF 90~92쪽)를 들고 상담을 받으시길 권합니다.']);}
+  else{
+    if(mains.length>1)R.push(['점수가 같은 갈래가 둘 이상','두 갈래 모두 주력 후보로 두고, 실제 학생부와 모의고사 성적표를 놓고 하나를 고르세요.']);
+    else R.push(['가장 높은 갈래 = 주력','여섯 장 가운데 3~4장을 '+NAME[mains[0]]+' 전형에 씁니다. 겨울 시간표의 중심도 여기에 둡니다. (자료 PDF '+BOOK[mains[0]]+'쪽)']);
+    if(subs.length)R.push(['두 번째 갈래 = 보험','주력이 흔들릴 때를 대비한 1~2장입니다. 주력과 준비가 겹치는 조합이 좋습니다. 교과+논술은 최저가 겹치고, 학종+교과는 내신이 겹칩니다.']);
+  }
+  var T={'교과':'추천 전형이 많은 대학부터 봅니다. 「졸업생 불가」 전형이 많으니 현역 때 꼭 쓰세요.','종합':'최저 없는 학종이 많습니다. 3학년 1학기 세특에서 「이어지는 탐구」 한 줄이 중요합니다.','논술':'최저를 먼저 확인합니다. 최저 없는 논술은 경쟁률이 높습니다.','정시':'정시에 학생부를 보는 대학인지 확인하고, 수시 여섯 장 중 2~3장은 정시보다 확실히 높은 곳에 씁니다.'};
+  KEYS.forEach(function(k){if(score(k)>=4)R.push([NAME[k]+' 4점 이상',T[k]]);});
+  var h=R.map(function(r){return '<div class="read"><b>'+esc(r[0])+'</b>'+esc(r[1])+'</div>';}).join('');
+  if(S.who==='nsu')h+='<div class="warn"><b>N수라면 꼭 확인할 것</b>2028학년도부터 학생부교과 전형 상당수가 졸업예정자만 받습니다. 아래 대학 목록은 졸업생이 지원할 수 없는 전형을 빼고 셌습니다. 9등급 내신이 대학마다 어떻게 쓰이는지는 자료 PDF 95~96쪽, 비교내신 기준 연도는 97쪽에 있습니다.</div>';
+  else h+='<div class="read"><b>최저가 있는 전형이라면</b>필요한 최저를 적고 맞출 과목 두세 개를 지금 정하세요. 최저는 수능 날이 아니라 이번 겨울 시간표에서 정해집니다.</div>';
+  $('reads').innerHTML=h;
+  var order=allLow?sorted.map(function(x){return x.k;}):mains.concat(subs).concat(KEYS.filter(function(k){return mains.indexOf(k)<0&&subs.indexOf(k)<0;}));
+  $('tabs').innerHTML=order.map(function(k){var l=mains.indexOf(k)>=0&&!allLow?' (주력)':subs.indexOf(k)>=0&&!allLow?' (보험)':'';return '<button class="tab" data-k="'+k+'">'+k+l+'</button>';}).join('');
+  document.querySelectorAll('.tab').forEach(function(b){b.onclick=function(){list(b.dataset.k);};});
+  list(order[0]);
+}
+function list(k){
+  CUR=k;document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('on',b.dataset.k===k);});
+  var nsu=S.who==='nsu';
+  var rows=U.map(function(u){
+    var items=k==='정시'?u.j:u.s.filter(function(r){return r.t===k;});
+    var ex=items.filter(function(r){return nsu&&r.g==='X';});
+    var ok=items.filter(function(r){return !(nsu&&r.g==='X');});
+    var n=ok.reduce(function(s,r){return s+(r.n||0);},0);
+    return {u:u,ok:ok,ex:ex,n:n};
+  }).filter(function(x){return x.n>0||x.ex.length;}).sort(function(a,b){return b.n-a.n;});
+  var lead=k==='정시'?'정시 모집인원이 큰 순서입니다. 학생부를 점수에 넣는 전형이 있는지도 함께 표시했습니다.':NAME[k]+' 모집인원이 큰 순서입니다.';
+  if(nsu)lead+=' 졸업생 지원이 불가능한 전형은 인원에서 뺐습니다.';
+  $('ulead').textContent=lead;
+  $('ul').innerHTML=rows.map(function(x){
+    var meta=[];
+    if(k==='정시'){var hb=x.ok.filter(function(r){return r.hb;}).length;meta.push(hb?'학생부 반영 전형 있음':'학생부 반영 없음');}
+    else{var mn=x.ok.filter(function(r){return r.min;}).reduce(function(s,r){return s+(r.n||0);},0);meta.push('최저 있는 전형 '+fmt(mn)+'명');var rc=x.ok.filter(function(r){return r.rec;}).length;if(rc)meta.push('학교 추천 필요 '+rc+'개');var rg=x.ok.filter(function(r){return r.r;}).length;if(rg)meta.push('지역인재 '+rg+'개');}
+    if(x.ex.length)meta.push('<span class="x">졸업생 불가 '+x.ex.length+'개 제외</span>');
+    var tb='<table><tr><th>'+(k==='정시'?'군 · 전형':'전형')+'</th><th class="r">인원</th><th>'+(k==='정시'?'학생부':'최저')+'</th><th>졸업생</th></tr>'+x.ok.concat(x.ex).map(function(r){var gz=r.g==='O'?'가능':r.g==='X'?'<span class="x">불가</span>':'확인 필요';return '<tr><td>'+(k==='정시'?esc(r.k)+'군 · ':'')+esc(r.nm)+'</td><td class="r">'+(r.n?fmt(r.n):'-')+'</td><td>'+(k==='정시'?(r.hb?'반영':'없음'):(r.min?'있음':'없음'))+'</td><td>'+gz+'</td></tr>';}).join('')+'</table><p class="pg" style="margin-top:8px">자료 PDF '+x.u.p+'쪽 대학 카드</p>';
+    return '<details class="u"><summary><span class="nm">'+esc(x.u.u)+'</span><span class="n">'+fmt(x.n)+'명</span><span class="meta">'+meta.join(' · ')+'</span></summary>'+tb+'</details>';
+  }).join('')||'<p class="note">해당 전형이 있는 대학이 없습니다.</p>';
+}
+load();
+if(S.who){pickWho(S.who);}
+if(S.who&&S.done){renderR();show('sr');}
+</script>
+</body>
+</html>
