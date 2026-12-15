@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<!-- aio-track:start (올인원 자료 페이지 추적 v1 2026-12-08: GA4 G-D3Z0P8VQ6G + 메타 픽셀 + 홈페이지·라이브클래스·예약 링크 꼬리표) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D3Z0P8VQ6G"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+(function(){
+var PIXEL=true;
+var h=location.hostname,seg=location.pathname.split('/').filter(Boolean);
+var SITE=/allinoneedu\.net$/.test(h)?h.split('.')[0]:(/github\.io$/.test(h)&&seg.length?seg[0]:h.split('.')[0]);
+SITE=(SITE||'site').toLowerCase().replace(/[^a-z0-9]+/g,'_');
+var TEACH=/^(areum|decision|goeun|hyuncheol|jasmine|kyunghee|pentakill|saerom|seokhoon|sujung|yongsik|yunju)$/.test(SITE);
+var pp=seg.slice(/github\.io$/.test(h)?1:0).join('_').replace(/\.html?$/,'');
+var PAGE=(pp||'home').toLowerCase().replace(/[^a-z0-9]+/g,'_').slice(0,40);
+var q=new URLSearchParams(location.search),IN='direct';
+try{if(q.get('utm_source')){sessionStorage.setItem('aio_in',q.get('utm_source'));}IN=sessionStorage.getItem('aio_in')||'';}catch(e){IN=q.get('utm_source')||'';}
+if(!IN){try{var rh=document.referrer?new URL(document.referrer).hostname:'';IN=!rh?'direct':(/allinoneedu\.net$/.test(rh)?'internal':'ref_'+rh.replace(/^www\./,'').split('.')[0]);}catch(e){IN='direct';}}
+IN=IN.toLowerCase().replace(/[^a-z0-9]+/g,'_').slice(0,30);
+gtag('js',new Date());gtag('config','G-D3Z0P8VQ6G',{site:SITE,page_key:PAGE});
+if(PIXEL){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2283027713094000');fbq('track','PageView');}
+function camp(u){var x=u.hostname+u.pathname;
+if(/jungsi/.test(x))return 'jungsi3_2027';if(/focus40|care|managed/.test(x))return 'care_2027';if(/decision/.test(x))return 'decision_2027';
+if(/consult/.test(x))return 'consult';if(/whattime/.test(x))return 'consult';if(/liveklass/.test(x))return 'ebook_free';return 'lead_'+SITE;}
+function target(u){var x=u.hostname;return /^(www\.)?allinoneedu\.net$/.test(x)||/liveklass\.com$/.test(x)||/whattime\.co\.kr$/.test(x);}
+function deco(a){try{var u=new URL(a.getAttribute('href'),location.href);if(!/^https?:$/.test(u.protocol)||!target(u))return;
+if(!u.searchParams.get('utm_source')){u.searchParams.set('utm_source',SITE);u.searchParams.set('utm_medium',TEACH?'teacher_page':'lead_page');u.searchParams.set('utm_campaign',camp(u));}
+if(!u.searchParams.get('utm_content'))u.searchParams.set('utm_content',PAGE+'__'+IN);a.href=u.toString();}catch(e){}}
+function all(){var L=document.querySelectorAll('a[href]');for(var i=0;i<L.length;i++)deco(L[i]);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);else all();
+document.addEventListener('click',function(ev){var a=ev.target&&ev.target.closest?ev.target.closest('a[href]'):null;if(!a)return;deco(a);
+try{var u=new URL(a.href,location.href),x=u.hostname+u.pathname,t='other';
+if(/\.pdf$/i.test(u.pathname)||a.hasAttribute('download'))t='pdf';else if(/kakao/.test(u.hostname))t='kakao';
+else if(/whattime|consult/.test(x))t='consult';else if(/jungsi|focus40|care|decision|payment/.test(x)&&/^(www\.)?allinoneedu\.net$/.test(u.hostname))t='program';
+else if(/liveklass/.test(u.hostname))t='liveklass';else if(/^(www\.)?allinoneedu\.net$/.test(u.hostname))t='homepage';else if(/allinoneedu\.net$/.test(u.hostname))t='other_page';
+if(t==='other'&&u.hostname===location.hostname)return;
+gtag('event','cta_click',{cta_type:t,site:SITE,page_key:PAGE,link_domain:u.hostname,link_url:u.origin+u.pathname,link_text:(a.innerText||'').trim().slice(0,60),in_source:IN});
+if(PIXEL&&window.fbq){if(t==='pdf')fbq('track','Lead',{content_name:SITE+'_'+PAGE});else if(t==='kakao')fbq('trackCustom','KakaoChannelAdd',{site:SITE});else if(t==='consult'||t==='program')fbq('trackCustom','ConsultationCTA',{site:SITE,cta:t});}}catch(e){}},true);
+})();
+</script>
+<!-- aio-track:end -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>희망 학과 선택과목 점검기 · 올인원에듀</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--ink:#071D2B;--blue:#4D86C6;--deep:#2B5A91;--paper:#F5F3EE;--red:#C62828;--line:#D9D4C8;--mut:#5B6670;--soft:#E7EEF7}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;background:var(--paper);color:var(--ink);font-size:16px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header.top{border-bottom:1px solid var(--line);background:var(--paper)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+header.top img{height:28px;width:auto;display:block}
+.tag{font-size:13px;color:var(--mut);text-align:right}
+.hero{padding:36px 0 22px}
+.kick{font-size:14px;font-weight:700;color:var(--deep);letter-spacing:.02em}
+h1{font-size:clamp(28px,6.4vw,42px);line-height:1.25;font-weight:800;margin:8px 0 12px;letter-spacing:-.02em}
+.lead{font-size:17px;color:#2A3A47}
+.link-note{margin-top:14px;font-size:14px;color:var(--mut);border-left:3px solid var(--blue);padding:4px 0 4px 12px}
+.steps{display:flex;gap:6px;margin:22px 0 0;flex-wrap:wrap}
+.steps span{font-size:13px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--mut);background:#fff}
+.steps span.on{border-color:var(--ink);color:#fff;background:var(--ink)}
+section.blk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 18px;margin:18px 0}
+h2{font-size:22px;line-height:1.35;font-weight:800;margin-bottom:6px;letter-spacing:-.01em}
+h2 .no{color:var(--blue);margin-right:6px}
+.sub{font-size:15px;color:var(--mut);margin-bottom:14px}
+.mgrp{margin:12px 0 4px;font-size:14px;font-weight:700;color:var(--deep)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:15px;padding:9px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer;min-height:44px}
+.chip:hover{border-color:var(--blue)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip .n{font-size:13px;opacity:.75;margin-left:4px}
+.cgrp{margin-top:14px}
+.cgrp h3{font-size:15px;font-weight:700;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.cgrp h3 i{font-style:normal;font-size:13px;color:var(--mut);font-weight:500}
+.sel-count{font-size:14px;color:var(--mut);margin-top:12px}
+.btn{font:inherit;font-size:16px;font-weight:700;padding:13px 20px;border-radius:10px;border:1px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer;min-height:48px}
+.btn.ghost{background:#fff;color:var(--ink)}
+.btn:disabled{opacity:.4;cursor:default}
+.row-btn{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+table.area{width:100%;border-collapse:collapse;font-size:15px}
+table.area th{font-size:13px;color:var(--mut);font-weight:600;text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
+table.area td{padding:9px 8px;border-bottom:1px solid #EEE9DF;vertical-align:top}
+table.area td.p{white-space:nowrap;font-variant-numeric:tabular-nums;width:76px}
+.bar{height:6px;background:#EEE9DF;border-radius:3px;margin-top:5px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--blue)}
+.st{display:inline-block;font-size:13px;font-weight:700;padding:2px 8px;border-radius:6px;white-space:nowrap}
+.st.ok{background:var(--soft);color:var(--deep)}
+.st.miss{background:#FBE9E9;color:var(--red)}
+.st.mid{background:#F3EFE6;color:#6B5B3E}
+.st.none{color:var(--mut);background:transparent;padding-left:0}
+.tk{font-size:13px;color:var(--mut)}
+.legend{font-size:14px;color:var(--mut);margin:10px 0 0}
+.cards{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:720px){.cards{grid-template-columns:1fr 1fr}}
+.sc{border:1px solid var(--line);border-radius:12px;padding:14px}
+.sc.hi{border-color:var(--deep)}
+.sc h4{font-size:17px;font-weight:800;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.sc h4 em{font-style:normal;font-size:13px;color:var(--mut);font-weight:500}
+.kv{display:flex;gap:14px;margin:8px 0;flex-wrap:wrap}
+.kv div{font-size:13px;color:var(--mut)}
+.kv b{display:block;font-size:20px;color:var(--ink);font-variant-numeric:tabular-nums}
+.sc .ty{font-size:14px}
+.sc .ex{font-size:14px;color:#3B4A56;margin-top:4px}
+.flag{font-size:13px;font-weight:700;color:var(--deep)}
+.callout{background:var(--soft);border-radius:10px;padding:14px 16px;font-size:15px;margin-top:14px}
+.callout b{display:block;margin-bottom:4px}
+.callout.warn{background:#FBE9E9}
+ul.dot{padding-left:18px;font-size:15px}
+ul.dot li{margin:4px 0}
+.sum{background:var(--ink);color:#fff;border-radius:16px;padding:22px 20px}
+.sum .h{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid rgba(255,255,255,.18);padding-bottom:12px;margin-bottom:14px}
+.sum .h img{height:22px;width:auto}
+.sum .h span{font-size:13px;opacity:.8}
+.sum h3{font-size:22px;font-weight:800;line-height:1.3}
+.sum .big{display:flex;gap:18px;margin:14px 0;flex-wrap:wrap}
+.sum .big div{font-size:13px;opacity:.85}
+.sum .big b{display:block;font-size:30px;line-height:1.1;opacity:1;font-variant-numeric:tabular-nums}
+.sum dl{font-size:15px}
+.sum dt{font-size:13px;opacity:.75;margin-top:10px}
+.sum dd{margin-top:2px}
+.sum .miss{color:#FFB4B4;font-weight:700}
+.sum .foot{font-size:13px;opacity:.7;margin-top:14px;border-top:1px solid rgba(255,255,255,.18);padding-top:10px}
+.cta{display:block;text-align:center;text-decoration:none}
+footer{padding:26px 0 44px;font-size:14px;color:var(--mut)}
+footer p{margin:6px 0}
+.hide{display:none}
+@media(max-width:480px){section.blk{padding:18px 14px}.wrap{padding:0 14px}table.area td,table.area th{padding:8px 5px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><img src="img/logo.png" alt="올인원에듀"><span class="tag">2027 구독형 설명회<br>얼리버드 회원 전용</span></div></header>
+<main class="wrap">
+  <div class="hero">
+    <div class="kick">예비 고2 · 얼리버드 선물 프로그램</div>
+    <h1>희망 학과 선택과목 점검기</h1>
+    <p class="lead">희망 학과를 고르고 아이가 들을 과목을 체크하면, 대학이 기대하는 과목을 채웠는지와 과목별 수행평가 모양을 한 번에 보여 드립니다.</p>
+    <p class="link-note">1월 16일 받으신 『2학년 선택과목 내신 지도』의 PART 2(과목별 수행평가 지도)와 PART 3(계열별 대학 권장과목 지도)를 우리 아이 시간표에 맞춰 바로 계산하는 도구입니다.</p>
+    <div class="steps" id="steps"><span class="on">1 희망 학과</span><span>2 과목 체크</span><span>3 점검 결과</span><span>4 요약 카드</span></div>
+  </div>
+
+  <section class="blk" id="s1">
+    <h2><span class="no">1</span>희망 학과를 골라 주세요</h2>
+    <p class="sub">대표 학과 15개 중 가장 가까운 곳을 고릅니다. 괄호 숫자는 그 학과 권장과목을 공개한 대학 수입니다. 아직 정하지 못했다면 「아직 못 정했어요」를 눌러 수행평가 점검만 볼 수 있습니다.</p>
+    <div id="majors"></div>
+  </section>
+
+  <section class="blk" id="s2">
+    <h2><span class="no">2</span>2학년에 들을 과목을 체크해 주세요</h2>
+    <p class="sub">학교에 낸 수강신청(또는 예정) 과목을 고릅니다. 학교마다 과목 이름이 조금 다를 수 있으니 가장 가까운 이름을 고르세요.</p>
+    <div id="subjs"></div>
+    <div class="cgrp"><h3>3학년에 들을 예정 <i>권장과목 점검에만 씁니다</i></h3><div class="chips" id="y3"></div></div>
+    <p class="sel-count" id="cnt">고른 과목 0개</p>
+    <div class="row-btn"><button class="btn" id="go">점검 결과 보기</button><button class="btn ghost" id="reset">처음부터 다시</button></div>
+  </section>
+
+  <div id="result" class="hide">
+    <section class="blk" id="s3a">
+      <h2><span class="no">3</span>대학 권장과목, 얼마나 채웠을까요</h2>
+      <p class="sub" id="areaSub"></p>
+      <div id="areaBox"></div>
+      <p class="legend">비율은 그 학과 권장과목을 공개한 대학 중 해당 영역 과목을 반영(권장)한다고 밝힌 대학의 비율입니다. 과목 이름이 아니라 영역 기준으로 맞춰 봅니다.</p>
+    </section>
+
+    <section class="blk" id="s3b">
+      <h2>고른 과목의 수행평가 모양</h2>
+      <p class="sub">133개 고교 2학년 평가계획에서 확인한 값입니다. 「수행 비율」은 학교별 수행평가 반영 비율의 중앙값, 「50% 이상」은 수행 비율이 50% 이상인 학교의 비율입니다.</p>
+      <div id="loadBox"></div>
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <section class="blk" id="s4">
+      <h2><span class="no">4</span>요약 카드</h2>
+      <p class="sub">화면을 캡처해 두시면 수강신청 변경이나 상담 때 바로 꺼내 보실 수 있습니다.</p>
+      <div class="sum" id="sum"></div>
+      <div class="callout"><b>다음에 할 일</b><ul class="dot" id="todo"></ul></div>
+      <div class="row-btn"><a class="btn cta" href="https://allinoneedu.liveklass.com/p/new-38?utm_source=gift_tool&utm_medium=tool&utm_campaign=subscribe_2027&utm_content=g2_tool" target="_blank" rel="noopener" data-aio="program">2027 구독형 설명회 일정 보기</a></div>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap">
+  <p>숫자는 학교알리미 2학년 교수·학습 및 평가 계획(133개 고교, 2,579개 과목)과 대입정보포털 「2028학년도 계열별 대표 모집단위별 반영과목」을 올인원에듀가 다시 센 값입니다. 학교알리미·대학 발표 기준이며, 새 계획이 나오면 바뀔 수 있습니다. 우리 학교 기준은 학교 평가계획에서, 대학별 정확한 과목은 각 대학 권장과목 안내에서 확인하세요.</p>
+  <p>이 프로그램은 2027 구독형 설명회 얼리버드 회원님만을 위해 만들었습니다. 링크를 다른 분께 넘기지 말아 주세요.</p>
+  <p>문의 올인원에듀 대표전화 070-7666-9507</p>
+</div></footer>
+<script>
+var D={"subj":{"문학":{"nm":"문학","g":"국어","n":108,"med":40.0,"p50":18,"ty":["논술·글쓰기","독서","프로젝트"],"tyc":[["논술·글쓰기",143],["독서",27],["프로젝트",18],["기타",13]],"ex":["독서 감상","수필 쓰기"]},"화법과언어":{"nm":"화법과 언어","g":"국어","n":20,"med":40.0,"p50":0,"ty":["논술·글쓰기","토론","발표"],"tyc":[["논술·글쓰기",10],["토론",7],["발표",7],["프로젝트",5]],"ex":["사회적 쟁점에 대해 주장과 반론하기","새로운 단어 창작하고 분석하기"]},"독서와작문":{"nm":"독서와 작문","g":"국어","n":19,"med":40.0,"p50":42,"ty":["논술·글쓰기","독서","프로젝트"],"tyc":[["논술·글쓰기",16],["독서",10],["프로젝트",5],["보고서",3]],"ex":["목적과 가치를 고려한 독서 실천","독서를 바탕으로 비판적 칼럼 쓰기"]},"주제탐구독서":{"nm":"주제 탐구 독서","g":"국어","n":24,"med":55.0,"p50":67,"ty":["독서","논술·글쓰기","보고서"],"tyc":[["독서",18],["논술·글쓰기",14],["보고서",10],["포트폴리오",5]],"ex":["주제 탐구 보고서","탐구 발표"]},"문학과영상":{"nm":"문학과 영상","g":"국어","n":16,"med":55.0,"p50":69,"ty":["논술·글쓰기","프로젝트","기타"],"tyc":[["논술·글쓰기",14],["프로젝트",7],["기타",5],["포트폴리오",5]],"ex":["시의 영상적 형상화","사회문화적 맥락을 고려한 영화 비평문 쓰기"]},"독서토론과글쓰기":{"nm":"독서 토론과 글쓰기","g":"국어","n":17,"med":40.0,"p50":35,"ty":["논술·글쓰기","토론","포트폴리오"],"tyc":[["논술·글쓰기",16],["토론",6],["포트폴리오",5],["독서",3]],"ex":["책 속 쟁점 분석과 글쓰기(작문)","독서 토론과 시평(시사에 관한 평론) 쓰기 활동"]},"대수":{"nm":"대수","g":"수학","n":122,"med":40.0,"p50":25,"ty":["논술·글쓰기","보고서","프로젝트"],"tyc":[["논술·글쓰기",90],["보고서",51],["프로젝트",47],["포트폴리오",40]],"ex":["수학 독서 탐구","탐구 활동지"]},"미적분Ⅰ":{"nm":"미적분Ⅰ","g":"수학","n":32,"med":40.0,"p50":25,"ty":["논술·글쓰기","프로젝트","보고서"],"tyc":[["논술·글쓰기",25],["프로젝트",9],["보고서",8],["독서",6]],"ex":["핵심개념 서술평가","미적분 개념을 활용한 심화탐구발표(도서기반)"]},"확률과통계":{"nm":"확률과 통계","g":"수학","n":18,"med":40.0,"p50":33,"ty":["보고서","논술·글쓰기","프로젝트"],"tyc":[["보고서",12],["논술·글쓰기",9],["프로젝트",8],["포트폴리오",4]],"ex":["데이터 기반 현상 분석 탐구","생활 속 확률과 통계 사례 탐구하기"]},"기하":{"nm":"기하","g":"수학","n":39,"med":40.0,"p50":33,"ty":["보고서","논술·글쓰기","프로젝트"],"tyc":[["보고서",23],["논술·글쓰기",19],["프로젝트",15],["포트폴리오",12]],"ex":["개념 이해와 논리적 서술","이차곡선의 성질 증명 및 발표"]},"인공지능수학":{"nm":"인공지능 수학","g":"수학","n":23,"med":50.0,"p50":65,"ty":["논술·글쓰기","보고서","프로젝트"],"tyc":[["논술·글쓰기",18],["보고서",11],["프로젝트",9],["포트폴리오",5]],"ex":["스스로 선정하고 탐구하는 인공지능 수학","AI 판단 규칙 설계 및 분류 한계 분석"]},"경제수학":{"nm":"경제 수학","g":"수학","n":15,"med":50.0,"p50":67,"ty":["논술·글쓰기","보고서","프로젝트"],"tyc":[["논술·글쓰기",14],["보고서",7],["프로젝트",7],["포트폴리오",6]],"ex":["개념 쓰기 및 문제 풀이","신문기사 작성하기"]},"영어Ⅰ":{"nm":"영어Ⅰ","g":"영어","n":121,"med":40.0,"p50":17,"ty":["논술·글쓰기","발표","퀴즈·형성"],"tyc":[["논술·글쓰기",93],["발표",53],["퀴즈·형성",35],["기타",32]],"ex":["기후 유니버설 디자인 제작하기","나만의 어휘 아카이브"]},"영미문학읽기":{"nm":"영미 문학 읽기","g":"영어","n":18,"med":60.0,"p50":72,"ty":["논술·글쓰기","발표","기타"],"tyc":[["논술·글쓰기",13],["발표",11],["기타",4],["포트폴리오",4]],"ex":["문학작품 성찰문 작성 및 발표","문학 작품 구절 쓰기"]},"미디어영어":{"nm":"미디어 영어","g":"영어","n":13,"med":40.0,"p50":46,"ty":["논술·글쓰기","발표","프로젝트"],"tyc":[["논술·글쓰기",8],["발표",7],["프로젝트",6],["보고서",6]],"ex":["나의 미디어 생활 소개하기","미디어 속 캐릭터 묘사하기"]},"세계시민과지리":{"nm":"세계시민과 지리","g":"사회","n":94,"med":40.0,"p50":18,"ty":["보고서","논술·글쓰기","프로젝트"],"tyc":[["보고서",55],["논술·글쓰기",52],["프로젝트",49],["발표",15]],"ex":["세계지도 분석하기","독서 활동지"]},"사회와문화":{"nm":"사회와 문화","g":"사회","n":88,"med":40.0,"p50":20,"ty":["보고서","논술·글쓰기","프로젝트"],"tyc":[["보고서",62],["논술·글쓰기",53],["프로젝트",28],["발표",11]],"ex":["사회학 연구 방법론 보고서","사회 불평등 현상 공감 발표 활동"]},"현대사회와윤리":{"nm":"현대사회와 윤리","g":"사회","n":87,"med":40.0,"p50":16,"ty":["논술·글쓰기","보고서","기타"],"tyc":[["논술·글쓰기",96],["보고서",23],["기타",16],["프로젝트",14]],"ex":["윤리 쟁점 탐구","미디어 속 윤리적 쟁점 분석 및 비판적 글쓰기"]},"세계사":{"nm":"세계사","g":"사회","n":81,"med":40.0,"p50":27,"ty":["논술·글쓰기","보고서","프로젝트"],"tyc":[["논술·글쓰기",61],["보고서",36],["프로젝트",27],["발표",13]],"ex":["중국 정치제도 평가하기","세계사 인물 탐구하기"]},"경제":{"nm":"경제","g":"사회","n":34,"med":40.0,"p50":35,"ty":["논술·글쓰기","보고서","프로젝트"],"tyc":[["논술·글쓰기",22],["보고서",19],["프로젝트",7],["포트폴리오",6]],"ex":["생활 속 경제 원리 찾기","경제 뉴스 분석"]},"정치":{"nm":"정치","g":"사회","n":32,"med":40.0,"p50":19,"ty":["논술·글쓰기","보고서","프로젝트"],"tyc":[["논술·글쓰기",21],["보고서",16],["프로젝트",13],["토론",5]],"ex":["민주주의 정책 제안서","모의 정상회담 프로필 작성"]},"윤리와사상":{"nm":"윤리와 사상","g":"사회","n":31,"med":40.0,"p50":39,"ty":["논술·글쓰기","보고서","포트폴리오"],"tyc":[["논술·글쓰기",35],["보고서",9],["포트폴리오",8],["발표",5]],"ex":["도교의 관점에서 바라본 현대 사회","불교 사상을 통한 사회문제 진단과 해결"]},"법과사회":{"nm":"법과 사회","g":"사회","n":22,"med":40.0,"p50":18,"ty":["논술·글쓰기","프로젝트","보고서"],"tyc":[["논술·글쓰기",21],["프로젝트",8],["보고서",5],["포트폴리오",3]],"ex":["생활 속 법률 분쟁 해결","사회 문제 개선을 위한 모의 입법"]},"동아시아역사기행":{"nm":"동아시아 역사 기행","g":"사회","n":17,"med":40.0,"p50":29,"ty":["보고서","프로젝트","논술·글쓰기"],"tyc":[["보고서",9],["프로젝트",8],["논술·글쓰기",6],["포트폴리오",4]],"ex":["역사 기행문 작성","기행문 광고 제작"]},"한국지리탐구":{"nm":"한국지리 탐구","g":"사회","n":13,"med":40.0,"p50":38,"ty":["프로젝트","보고서","논술·글쓰기"],"tyc":[["프로젝트",7],["보고서",7],["논술·글쓰기",6],["퀴즈·형성",3]],"ex":["지리정보기술 기반 탐구 프로젝트","모빌리티 환경 변화 분석 및 관련 효과 논술하기"]},"물리학":{"nm":"물리학","g":"과학","n":110,"med":40.0,"p50":28,"ty":["실험","논술·글쓰기","보고서"],"tyc":[["실험",109],["논술·글쓰기",47],["보고서",37],["포트폴리오",15]],"ex":["실험 및 자료 해석","과학 독후 활동"]},"화학":{"nm":"화학","g":"과학","n":117,"med":40.0,"p50":26,"ty":["실험","보고서","논술·글쓰기"],"tyc":[["실험",117],["보고서",57],["논술·글쓰기",38],["프로젝트",19]],"ex":["분자의 루이스 구조 표현","산과 염기의 중화 반응"]},"생명과학":{"nm":"생명과학","g":"과학","n":114,"med":40.0,"p50":28,"ty":["실험","논술·글쓰기","보고서"],"tyc":[["실험",86],["논술·글쓰기",51],["보고서",46],["프로젝트",26]],"ex":["우리 학교 바이오 블리츠","염색체 이동 디지털 모델링"]},"지구과학":{"nm":"지구과학","g":"과학","n":98,"med":40.0,"p50":30,"ty":["보고서","실험","논술·글쓰기"],"tyc":[["보고서",60],["실험",48],["논술·글쓰기",41],["프로젝트",24]],"ex":["주제 탐구 보고서","방사성 동위원소 반감기를 활용한 절대 연령 분석"]},"역학과에너지":{"nm":"역학과 에너지","g":"과학","n":15,"med":40.0,"p50":40,"ty":["실험","보고서","발표"],"tyc":[["실험",8],["보고서",6],["발표",4],["논술·글쓰기",3]],"ex":["역학과 에너지 문제 제작 및 발표","논술형 평가"]},"물질과에너지":{"nm":"물질과 에너지","g":"과학","n":14,"med":40.0,"p50":43,"ty":["실험","보고서","포트폴리오"],"tyc":[["실험",10],["보고서",8],["포트폴리오",4],["논술·글쓰기",2]],"ex":["농도, 온도, 촉매에 따른 반응속도 측정하기","용액의 성질"]},"세포와물질대사":{"nm":"세포와 물질대사","g":"과학","n":15,"med":40.0,"p50":47,"ty":["실험","프로젝트","보고서"],"tyc":[["실험",12],["프로젝트",4],["보고서",3],["발표",2]],"ex":["세포호흡과정을 역할놀이로 표현하기","광합성 색소 분리하기"]},"정보":{"nm":"정보","g":"정보·제2외국어·한문","n":32,"med":60.0,"p50":78,"ty":["프로젝트","실기","보고서"],"tyc":[["프로젝트",34],["실기",13],["보고서",11],["논술·글쓰기",8]],"ex":["빅데이터 시각화를 통한 사회 읽기","컴퓨팅 사고력을 활용한 알고리즘 설계"]},"인공지능기초":{"nm":"인공지능 기초","g":"정보·제2외국어·한문","n":23,"med":60.0,"p50":83,"ty":["프로젝트","논술·글쓰기","보고서"],"tyc":[["프로젝트",22],["논술·글쓰기",9],["보고서",8],["실기",5]],"ex":["인공지능 인사이트 프로젝트","머신러닝 메이커스 프로젝트"]},"일본어":{"nm":"일본어","g":"정보·제2외국어·한문","n":81,"med":50.0,"p50":58,"ty":["논술·글쓰기","기타","구술·인터뷰"],"tyc":[["논술·글쓰기",45],["기타",38],["구술·인터뷰",26],["발표",20]],"ex":["히라가나 글자 맞추기 활동","의사소통 기본 표현 정보 전달하기"]},"중국어":{"nm":"중국어","g":"정보·제2외국어·한문","n":62,"med":50.0,"p50":71,"ty":["논술·글쓰기","발표","구술·인터뷰"],"tyc":[["논술·글쓰기",44],["발표",34],["구술·인터뷰",22],["보고서",16]],"ex":["그 외 유형","중국어 음성 자료 이해 및 응답 표현 작성하기"]},"한문":{"nm":"한문","g":"정보·제2외국어·한문","n":13,"med":40.0,"p50":38,"ty":["논술·글쓰기","기타","보고서"],"tyc":[["논술·글쓰기",13],["기타",5],["보고서",4],["포트폴리오",3]],"ex":["단원별 한문 쓰기","자신이 뽑은 한문고전 명구 해석하기"]}},"groups":[["국어",["문학","화법과언어","독서와작문","주제탐구독서","문학과영상","독서토론과글쓰기"]],["수학",["대수","미적분Ⅰ","확률과통계","기하","인공지능수학","경제수학"]],["영어",["영어Ⅰ","영미문학읽기","미디어영어"]],["사회",["세계시민과지리","사회와문화","현대사회와윤리","세계사","경제","정치","윤리와사상","법과사회","동아시아역사기행","한국지리탐구"]],["과학",["물리학","화학","생명과학","지구과학","역학과에너지","물질과에너지","세포와물질대사"]],["정보·제2외국어·한문",["정보","인공지능기초","일본어","중국어","한문"]]],"area":[["국어",["문학","화법과언어","독서와작문","주제탐구독서","문학과영상","독서토론과글쓰기"]],["영어",["영어Ⅰ","영미문학읽기","미디어영어"]],["대수",["대수"]],["확률과 통계",["확률과통계"]],["미적분Ⅰ",["미적분Ⅰ"]],["미적분Ⅱ",["미적분Ⅱ"]],["기하",["기하"]],["일반사회",["사회와문화","경제","정치","법과사회"]],["역사",["세계사","동아시아역사기행"]],["지리",["세계시민과지리","한국지리탐구"]],["윤리",["현대사회와윤리","윤리와사상"]],["물리학",["물리학","역학과에너지"]],["화학",["화학","물질과에너지"]],["생명과학",["생명과학","세포와물질대사"]],["지구과학",["지구과학"]]],"majors":[{"k":"인문|영어영문","g":"인문","m":"영어영문","n":14,"p":{"국어":64,"영어":86,"대수":21,"확률과 통계":36,"미적분Ⅰ":21,"미적분Ⅱ":21,"기하":21,"일반사회":71,"역사":64,"지리":57,"윤리":71,"물리학":0,"화학":0,"생명과학":0,"지구과학":0}},{"k":"인문|철학","g":"인문","m":"철학","n":13,"p":{"국어":92,"영어":62,"대수":23,"확률과 통계":23,"미적분Ⅰ":23,"미적분Ⅱ":23,"기하":23,"일반사회":62,"역사":62,"지리":62,"윤리":85,"물리학":0,"화학":0,"생명과학":0,"지구과학":0}},{"k":"사회|경영","g":"사회","m":"경영","n":25,"p":{"국어":40,"영어":60,"대수":64,"확률과 통계":76,"미적분Ⅰ":72,"미적분Ⅱ":52,"기하":40,"일반사회":52,"역사":44,"지리":48,"윤리":48,"물리학":16,"화학":16,"생명과학":16,"지구과학":12}},{"k":"사회|심리","g":"사회","m":"심리","n":11,"p":{"국어":55,"영어":64,"대수":36,"확률과 통계":64,"미적분Ⅰ":36,"미적분Ⅱ":9,"기하":9,"일반사회":55,"역사":36,"지리":36,"윤리":45,"물리학":9,"화학":9,"생명과학":9,"지구과학":9}},{"k":"교육|국어교육","g":"교육","m":"국어교육","n":11,"p":{"국어":91,"영어":18,"대수":9,"확률과 통계":9,"미적분Ⅰ":9,"미적분Ⅱ":9,"기하":9,"일반사회":27,"역사":36,"지리":27,"윤리":27,"물리학":0,"화학":0,"생명과학":0,"지구과학":0}},{"k":"교육|수학교육","g":"교육","m":"수학교육","n":14,"p":{"국어":21,"영어":14,"대수":71,"확률과 통계":86,"미적분Ⅰ":86,"미적분Ⅱ":100,"기하":100,"일반사회":0,"역사":0,"지리":0,"윤리":0,"물리학":36,"화학":29,"생명과학":36,"지구과학":29}},{"k":"자연|생명과학","g":"자연","m":"생명과학","n":16,"p":{"국어":0,"영어":12,"대수":44,"확률과 통계":44,"미적분Ⅰ":56,"미적분Ⅱ":62,"기하":44,"일반사회":0,"역사":0,"지리":0,"윤리":0,"물리학":31,"화학":88,"생명과학":100,"지구과학":12}},{"k":"자연|물리","g":"자연","m":"물리","n":18,"p":{"국어":0,"영어":11,"대수":67,"확률과 통계":67,"미적분Ⅰ":72,"미적분Ⅱ":89,"기하":83,"일반사회":0,"역사":0,"지리":0,"윤리":0,"물리학":100,"화학":50,"생명과학":22,"지구과학":17}},{"k":"자연|화학","g":"자연","m":"화학","n":21,"p":{"국어":0,"영어":5,"대수":52,"확률과 통계":57,"미적분Ⅰ":67,"미적분Ⅱ":67,"기하":52,"일반사회":0,"역사":0,"지리":0,"윤리":0,"물리학":57,"화학":100,"생명과학":57,"지구과학":14}},{"k":"공학|기계공학","g":"공학","m":"기계공학","n":24,"p":{"국어":12,"영어":21,"대수":62,"확률과 통계":62,"미적분Ⅰ":79,"미적분Ⅱ":96,"기하":83,"일반사회":4,"역사":4,"지리":4,"윤리":4,"물리학":96,"화학":71,"생명과학":38,"지구과학":38}},{"k":"공학|컴퓨터공학","g":"공학","m":"컴퓨터공학","n":35,"p":{"국어":11,"영어":20,"대수":69,"확률과 통계":74,"미적분Ⅰ":80,"미적분Ⅱ":89,"기하":74,"일반사회":3,"역사":3,"지리":3,"윤리":3,"물리학":66,"화학":57,"생명과학":54,"지구과학":43}},{"k":"의약|약학","g":"의약","m":"약학","n":11,"p":{"국어":0,"영어":9,"대수":55,"확률과 통계":64,"미적분Ⅰ":64,"미적분Ⅱ":82,"기하":55,"일반사회":0,"역사":0,"지리":0,"윤리":0,"물리학":18,"화학":100,"생명과학":100,"지구과학":0}},{"k":"의약|의예","g":"의약","m":"의예","n":18,"p":{"국어":11,"영어":33,"대수":67,"확률과 통계":72,"미적분Ⅰ":72,"미적분Ⅱ":89,"기하":67,"일반사회":0,"역사":0,"지리":0,"윤리":0,"물리학":39,"화학":78,"생명과학":94,"지구과학":22}},{"k":"예체능|시각디자인","g":"예체능","m":"시각디자인","n":5,"p":{"국어":80,"영어":80,"대수":0,"확률과 통계":0,"미적분Ⅰ":0,"미적분Ⅱ":0,"기하":0,"일반사회":20,"역사":20,"지리":20,"윤리":20,"물리학":20,"화학":0,"생명과학":0,"지구과학":0}},{"k":"예체능|체육","g":"예체능","m":"체육","n":4,"p":{"국어":75,"영어":50,"대수":0,"확률과 통계":0,"미적분Ⅰ":50,"미적분Ⅱ":50,"기하":50,"일반사회":50,"역사":50,"지리":50,"윤리":50,"물리학":50,"화학":50,"생명과학":50,"지구과학":50}}]};
+var KEY='aio_g2_tool_v1';
+var st={major:null,sel:[]};
+try{var sv=JSON.parse(localStorage.getItem(KEY)||'null');if(sv&&sv.sel)st=sv;}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}}
+function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e;}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function nm(k){return D.subj[k]?D.subj[k].nm:k;}
+function steps(n){var s=document.querySelectorAll('#steps span');for(var i=0;i<s.length;i++)s[i].className=i<n?'on':'';}
+
+function drawMajors(){
+  var box=document.getElementById('majors');box.innerHTML='';
+  var gs=[];D.majors.forEach(function(m){if(gs.indexOf(m.g)<0)gs.push(m.g);});
+  gs.forEach(function(g){
+    box.appendChild(el('div','mgrp',esc(g)));
+    var c=el('div','chips');
+    D.majors.filter(function(m){return m.g===g;}).forEach(function(m){
+      var b=el('button','chip'+(st.major===m.k?' on':''),esc(m.m)+'<span class="n">('+m.n+')</span>');
+      b.type='button';b.onclick=function(){st.major=m.k;save();drawMajors();steps(2);};c.appendChild(b);
+    });
+    box.appendChild(c);
+  });
+  box.appendChild(el('div','mgrp','정하지 못했다면'));
+  var c2=el('div','chips');var u=el('button','chip'+(st.major==='none'?' on':''),'아직 못 정했어요');u.type='button';
+  u.onclick=function(){st.major='none';save();drawMajors();steps(2);};c2.appendChild(u);box.appendChild(c2);
+}
+function chip(k,label,sub){
+  var on=st.sel.indexOf(k)>=0;
+  var b=el('button','chip'+(on?' on':''),esc(label)+(sub?'<span class="n">'+esc(sub)+'</span>':''));b.type='button';
+  b.onclick=function(){var i=st.sel.indexOf(k);if(i>=0)st.sel.splice(i,1);else st.sel.push(k);save();drawSubj();};
+  return b;
+}
+function drawSubj(){
+  var box=document.getElementById('subjs');box.innerHTML='';
+  D.groups.forEach(function(g){
+    var w=el('div','cgrp');w.appendChild(el('h3','',esc(g[0])));var c=el('div','chips');
+    g[1].forEach(function(k){c.appendChild(chip(k,nm(k)));});w.appendChild(c);box.appendChild(w);
+  });
+  var y=document.getElementById('y3');y.innerHTML='';y.appendChild(chip('미적분Ⅱ','미적분Ⅱ'));
+  var n=st.sel.filter(function(k){return D.subj[k];}).length;
+  document.getElementById('cnt').textContent='고른 과목 '+n+'개'+(st.sel.indexOf('미적분Ⅱ')>=0?' (3학년 미적분Ⅱ 별도)':'');
+}
+
+function areaStatus(p,has){
+  if(p===0)return has?['ok','들음']:['none','해당 적음'];
+  if(has)return ['ok','채움'];
+  if(p>=67)return ['miss','빠짐'];
+  if(p>=34)return ['mid','확인'];
+  return ['none','일부 대학'];
+}
+function analyse(){
+  var m=D.majors.filter(function(x){return x.k===st.major;})[0]||null;
+  var rows=[];
+  if(m){D.area.forEach(function(a){
+    var p=m.p[a[0]]||0;var has=a[1].filter(function(k){return st.sel.indexOf(k)>=0;});
+    rows.push({a:a[0],p:p,has:has,cand:a[1]});
+  });rows.sort(function(x,y){return y.p-x.p;});}
+  var key=rows.filter(function(r){return r.p>=67;});
+  var keyOk=key.filter(function(r){return r.has.length;});
+  var miss=key.filter(function(r){return !r.has.length;});
+  var half=rows.filter(function(r){return r.p>=34&&r.p<67&&!r.has.length;});
+  var subs=st.sel.filter(function(k){return D.subj[k];});
+  var hi=subs.filter(function(k){return D.subj[k].med>=50;});
+  var tc={};subs.forEach(function(k){D.subj[k].tyc.forEach(function(t){tc[t[0]]=(tc[t[0]]||0)+t[1];});});
+  var top=Object.keys(tc).filter(function(t){return t!=='기타';}).sort(function(a,b){return tc[b]-tc[a];}).slice(0,3);
+  var lab=subs.filter(function(k){return D.subj[k].ty.indexOf('실험')>=0;});
+  var essay=subs.filter(function(k){return D.subj[k].ty[0]==='논술·글쓰기';});
+  return {m:m,rows:rows,key:key,keyOk:keyOk,miss:miss,half:half,subs:subs,hi:hi,top:top,lab:lab,essay:essay};
+}
+function render(){
+  var r=analyse();
+  document.getElementById('result').className='';
+  // 권장과목
+  var ab=document.getElementById('areaBox'),sub=document.getElementById('areaSub');
+  if(!r.m){sub.textContent='희망 학과를 고르지 않아 권장과목 점검은 건너뜁니다. 위 1단계에서 학과를 고르면 바로 계산합니다.';ab.innerHTML='';}
+  else{
+    sub.innerHTML='<b>'+esc(r.m.g+' · '+r.m.m)+'</b> 권장과목을 공개한 대학 '+r.m.n+'곳 기준입니다. 많은 대학이 기대하는 영역부터 보여 드립니다.';
+    var h='<table class="area"><tr><th>영역</th><th>대학 비율</th><th>우리 아이</th></tr>';
+    r.rows.forEach(function(x){
+      var s=areaStatus(x.p,x.has.length>0);
+      var who=x.has.length?x.has.map(nm).join(', '):'<span class="tk">'+x.cand.map(nm).join(' · ')+'</span>';
+      h+='<tr><td><b>'+esc(x.a)+'</b></td><td class="p">'+(x.p?x.p+'%':'-')+'<div class="bar"><i style="width:'+x.p+'%"></i></div></td><td><span class="st '+s[0]+'">'+s[1]+'</span><br>'+who+'</td></tr>';
+    });
+    h+='</table>';
+    if(r.miss.length)h+='<div class="callout warn"><b>대부분 대학이 기대하는데 비어 있는 영역</b>'+r.miss.map(function(x){return esc(x.a)+'('+x.p+'%)';}).join(', ')+'. 학교 과목 변경 기간이 남았는지, 3학년에 들을 수 있는지 먼저 확인해 보세요.</div>';
+    else if(r.key.length)h+='<div class="callout"><b>대부분 대학이 기대하는 영역은 모두 채웠습니다</b>'+r.key.map(function(x){return esc(x.a);}).join(', ')+' 영역에 과목이 있습니다. 이제 그 과목의 수행평가 준비가 중요합니다.</div>';
+    if(r.half.length)h+='<div class="callout"><b>대학 절반 안팎이 기대하는 영역</b>'+r.half.map(function(x){return esc(x.a)+'('+x.p+'%)';}).join(', ')+'. 목표 대학 안내에서 이 영역을 요구하는지 확인해 보세요.</div>';
+    ab.innerHTML=h;
+  }
+  // 수행
+  var lb=document.getElementById('loadBox'),cs=document.getElementById('cards');cs.innerHTML='';
+  if(!r.subs.length){lb.innerHTML='<div class="callout">2학년 과목을 하나 이상 고르면 과목별 수행평가 모양을 보여 드립니다.</div>';}
+  else{
+    var t='<div class="callout"><b>이 조합에서 가장 자주 만나는 수행 모양</b>'+(r.top.length?r.top.join(' · '):'-')+'.';
+    if(r.lab.length)t+=' 실험이 자주 나오는 과목이 '+r.lab.length+'개('+r.lab.map(nm).join(', ')+')라 실험 보고서 쓰는 법을 미리 익혀 두면 좋습니다.';
+    if(r.essay.length)t+=' 논술형 글쓰기가 가장 많은 과목은 '+r.essay.map(nm).join(', ')+'입니다.';
+    t+='</div>';
+    if(r.hi.length)t+='<div class="callout warn"><b>수행 비율이 50% 이상인 과목</b>'+r.hi.map(function(k){return nm(k)+' '+D.subj[k].med+'%';}).join(', ')+'. 이런 과목은 지필보다 수행 한 번이 등급을 가를 가능성이 더 큽니다.</div>';
+    else t+='<p class="legend">고른 과목은 모두 수행 비율 중앙값이 50% 미만입니다.</p>';
+    lb.innerHTML=t;
+    r.subs.slice().sort(function(a,b){return D.subj[b].med-D.subj[a].med||D.subj[b].p50-D.subj[a].p50;}).forEach(function(k){
+      var s=D.subj[k];var c=el('div','sc'+(s.med>=50?' hi':''));
+      c.innerHTML='<h4>'+esc(s.nm)+'<em>'+esc(s.g)+' · 학교 '+s.n+'곳</em></h4>'+
+        '<div class="kv"><div><b>'+s.med+'%</b>수행 비율</div><div><b>'+s.p50+'%</b>50% 이상 학교</div></div>'+
+        '<div class="ty"><span class="flag">자주 나오는 수행</span> '+esc(s.ty.join(' · '))+'</div>'+
+        (s.ex.length?'<div class="ex">실제 과제 예: '+s.ex.map(esc).join(' / ')+'</div>':'')+
+        (s.n<20?'<div class="legend">학교 수가 적어 학교마다 차이가 클 수 있습니다.</div>':'');
+      cs.appendChild(c);
+    });
+  }
+  // 요약
+  var sm=document.getElementById('sum');
+  var mt=r.m?esc(r.m.g+' · '+r.m.m):'희망 학과 미정';
+  var s='<div class="h"><img src="img/logo.png" alt="올인원에듀" style="filter:brightness(0) invert(1)"><span>예비 고2 선택과목 점검</span></div>'+
+    '<h3>'+mt+'</h3><div class="big">'+
+    (r.m?'<div><b>'+r.keyOk.length+' / '+r.key.length+'</b>핵심 영역 채움</div>':'')+
+    '<div><b>'+r.subs.length+'</b>2학년 과목</div><div><b>'+r.hi.length+'</b>수행 50% 이상 과목</div></div><dl>';
+  if(r.m){s+='<dt>대부분 대학이 기대하는 영역 (67% 이상)</dt><dd>'+(r.key.length?r.key.map(function(x){return x.has.length?esc(x.a):'<span class="miss">'+esc(x.a)+' 빠짐</span>';}).join(', '):'없음')+'</dd>';
+    if(r.half.length)s+='<dt>확인이 필요한 영역 (34~66%)</dt><dd>'+r.half.map(function(x){return esc(x.a);}).join(', ')+'</dd>';}
+  s+='<dt>고른 과목</dt><dd>'+(r.subs.length?r.subs.map(nm).join(', '):'-')+(st.sel.indexOf('미적분Ⅱ')>=0?' / 3학년 미적분Ⅱ':'')+'</dd>';
+  s+='<dt>자주 만나는 수행 모양</dt><dd>'+(r.top.length?r.top.join(' · '):'-')+'</dd>';
+  if(r.hi.length)s+='<dt>수행 비율이 높은 과목</dt><dd>'+r.hi.map(nm).join(', ')+'</dd>';
+  s+='</dl><div class="foot">학교알리미 133개 고교 평가계획 · 대입정보포털 2028 반영과목 기준 · 올인원에듀 집계</div>';
+  sm.innerHTML=s;
+  var td=[];
+  if(r.miss.length)td.push('빠진 영역('+r.miss.map(function(x){return x.a;}).join(', ')+')을 담임 선생님께 여쭤 과목 변경 기간과 3학년 개설 여부를 확인합니다.');
+  td.push('고른 과목의 우리 학교 「교수·학습 및 평가 계획」을 학교알리미에서 내려받아 수행 비율과 시기를 확인합니다. 방법은 『2학년 선택과목 내신 지도』 PART 4에 있습니다.');
+  if(r.lab.length)td.push('겨울방학에 실험 보고서 한 편(가설, 변인, 결과 해석)을 써 보며 형식에 익숙해집니다.');
+  if(r.essay.length)td.push('논술형 수행에 대비해 한 주에 한 편, 주제 하나로 600자 글을 써 봅니다.');
+  if(r.hi.length)td.push('수행 비율이 높은 과목('+r.hi.map(nm).join(', ')+')은 3월 첫 수행 일정부터 달력에 적어 둡니다.');
+  document.getElementById('todo').innerHTML=td.map(function(x){return '<li>'+esc(x)+'</li>';}).join('');
+  steps(4);
+}
+document.getElementById('go').onclick=function(){render();document.getElementById('s3a').scrollIntoView({behavior:'smooth',block:'start'});};
+document.getElementById('reset').onclick=function(){st={major:null,sel:[]};save();drawMajors();drawSubj();document.getElementById('result').className='hide';steps(1);};
+drawMajors();drawSubj();
+if(st.major||st.sel.length){steps(st.sel.length?3:2);}
+</script>
+</body>
+</html>
