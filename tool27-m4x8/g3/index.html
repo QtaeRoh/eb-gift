@@ -117,6 +117,24 @@ footer p+p{margin-top:6px}
 .hide{display:none}
 @media (min-width:900px){h1{font-size:36px}.hero{padding-top:52px}}
 </style>
+<!-- gate:start -->
+<style>html.gated body>*:not(#gate){display:none!important}
+#gate{min-height:100vh;display:flex;align-items:center;justify-content:center;background:#F5F3EE;color:#071D2B;font-family:Pretendard,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;padding:32px 20px;word-break:keep-all}
+#gate .in{max-width:520px;width:100%;border-top:2px solid #071D2B;padding-top:22px}
+#gate .k{color:#2B5A91;font-weight:700;font-size:15px}
+#gate h1{font-size:clamp(26px,7vw,36px);line-height:1.3;font-weight:800;margin:10px 0 14px;letter-spacing:-.02em}
+#gate p{font-size:16px;line-height:1.65;color:#3a4a57;margin:0 0 10px}
+#gate .cd{display:flex;gap:10px;margin:22px 0}
+#gate .cd div{flex:1;background:#fff;border:1px solid #d9d4c8;border-radius:10px;padding:14px 6px;text-align:center}
+#gate .cd b{display:block;font-size:30px;font-weight:800;color:#071D2B}
+#gate .cd span{font-size:13px;color:#5b6872}
+#gate .s{font-size:14px;color:#5b6872}</style>
+<script>(function(){var OPEN=Date.parse('2027-01-23T09:00:00+09:00');var pv=false;try{var q=new URLSearchParams(location.search);if(q.get('pv')==='1')sessionStorage.setItem('gift_pv','1');pv=sessionStorage.getItem('gift_pv')==='1';}catch(e){}
+if(pv||Date.now()>=OPEN)return;var d=document.documentElement;d.classList.add('gated');
+function draw(){var g=document.getElementById('gate');if(!g){g=document.createElement('div');g.id='gate';g.innerHTML='<div class="in"><div class="k">2027 구독형 설명회 얼리버드 두 번째 선물</div><h1>1월 23일(토) 오전 9시에<br>열립니다</h1><p>얼리버드 회원님께 드리는 학년별 프로그램입니다. 열리는 날 알림톡으로도 다시 알려 드립니다.</p><div class="cd"><div><b id="gd">0</b><span>일</span></div><div><b id="gh">0</b><span>시간</span></div><div><b id="gm">0</b><span>분</span></div></div><p class="s">이 주소를 저장해 두시면 그 시각에 그대로 열립니다. 문의 070-7666-9507 · 올인원에듀</p></div>';document.body.insertBefore(g,document.body.firstChild);}
+var r=OPEN-Date.now();if(r<=0){location.reload();return;}var m=Math.floor(r/60000);document.getElementById('gd').textContent=Math.floor(m/1440);document.getElementById('gh').textContent=Math.floor(m%1440/60);document.getElementById('gm').textContent=m%60;}
+function go(){draw();setInterval(draw,20000);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
+<!-- gate:end -->
 </head>
 <body>
 <header><div class="wrap"><img src="img/logo_white.png" alt="올인원에듀"><span class="tag">2027 구독형 설명회<br>얼리버드 회원 전용</span></div></header>
